@@ -1,10 +1,30 @@
 "use client";
 
-import { useEffect, useRef, type CSSProperties } from "react";
+import { forwardRef, useEffect, useRef, type CSSProperties, type HTMLAttributes, type ThHTMLAttributes, type TdHTMLAttributes } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ArrowRight, Columns3, ExternalLink, Share2, X } from "lucide-react";
 import { type Benefit, type OfferStatus, getOfferStatus } from "@/lib/benefits";
 import "./compare-benefits.css";
+
+/**
+ * Table primitives adapted from Origin UI Table (21st.dev demo 95).
+ * https://21st.dev/@originui/components/table
+ * Copyright (c) 2025 Origin UI. MIT; see THIRD_PARTY_NOTICES.md.
+ * Plain CSS replaces utility classes; the named scroll region remains outside.
+ */
+const Table = forwardRef<HTMLTableElement, HTMLAttributes<HTMLTableElement>>(({ className, ...props }, ref) => <table ref={ref} className={["comparison-table", className].filter(Boolean).join(" ")} {...props} />);
+Table.displayName = "Table";
+const TableHeader = forwardRef<HTMLTableSectionElement, HTMLAttributes<HTMLTableSectionElement>>((props, ref) => <thead ref={ref} {...props} />);
+TableHeader.displayName = "TableHeader";
+const TableBody = forwardRef<HTMLTableSectionElement, HTMLAttributes<HTMLTableSectionElement>>((props, ref) => <tbody ref={ref} {...props} />);
+TableBody.displayName = "TableBody";
+const TableRow = forwardRef<HTMLTableRowElement, HTMLAttributes<HTMLTableRowElement>>((props, ref) => <tr ref={ref} {...props} />);
+TableRow.displayName = "TableRow";
+const TableHead = forwardRef<HTMLTableCellElement, ThHTMLAttributes<HTMLTableCellElement>>((props, ref) => <th ref={ref} {...props} />);
+TableHead.displayName = "TableHead";
+const TableCell = forwardRef<HTMLTableCellElement, TdHTMLAttributes<HTMLTableCellElement>>((props, ref) => <td ref={ref} {...props} />);
+TableCell.displayName = "TableCell";
+
 
 const statusNames: Record<OfferStatus, string> = {
   active: "진행 중",
@@ -143,6 +163,7 @@ export function CompareDialog({
       <div className="comparison-dialog-content">
         <header className="comparison-header">
           <div>
+            <span className="comparison-title-icon"><Columns3 size={18} aria-hidden="true" />함께 고르기</span>
             <h2 id="comparison-title">혜택 비교</h2>
             <p id="comparison-description">{offers.length > 1 ? "가격부터 준비물까지, 같이 갈 곳을 골라봐요." : "혜택이 하나 남았어요. 다른 혜택을 더 담아 비교해 보세요."}</p>
           </div>
@@ -150,13 +171,13 @@ export function CompareDialog({
         </header>
         <p id="comparison-scroll-hint" className="comparison-scroll-hint">표를 좌우로 밀어 나머지 혜택도 확인해요.<ArrowRight size={15} aria-hidden="true" /></p>
         <div className="comparison-table-region" role="region" aria-label="선택한 혜택 비교표" aria-describedby="comparison-scroll-hint" tabIndex={0}>
-          <table className="comparison-table" style={{ "--comparison-columns": Math.max(1, offers.length) } as CSSProperties}>
+          <Table style={{ "--comparison-columns": Math.max(1, offers.length) } as CSSProperties}>
             <caption className="comparison-sr-only">선택한 혜택의 내용, 동반 조건, 마감일, 지역, 준비물과 상태 비교</caption>
-            <thead>
-              <tr>
-                <th scope="col" className="comparison-corner">비교 항목</th>
+            <TableHeader>
+              <TableRow>
+                <TableHead scope="col" className="comparison-corner">비교 항목</TableHead>
                 {offers.map(offer => (
-                  <th scope="col" key={offer.id}>
+                  <TableHead scope="col" key={offer.id}>
                     <div className="comparison-offer-heading">
                       <div><span className="comparison-brand">{offer.brand}</span><strong>{offer.title}</strong></div>
                       <button
@@ -167,32 +188,32 @@ export function CompareDialog({
                         aria-label={`${offer.brand} ${offer.title} 비교에서 빼기`}
                       ><X size={17} aria-hidden="true" /></button>
                     </div>
-                  </th>
+                  </TableHead>
                 ))}
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">혜택</th>
-                {offers.map(offer => <td key={offer.id}><strong className="comparison-benefit">{offer.priceLabel}</strong>{offer.summary !== offer.priceLabel && <p className="comparison-secondary">{offer.summary}</p>}</td>)}
-              </tr>
-              <tr><th scope="row">동반 조건</th>{offers.map(offer => <td key={offer.id}>{offer.companion}</td>)}</tr>
-              <tr>
-                <th scope="row">마감일</th>
-                {offers.map(offer => <td key={offer.id}><span>{offer.bookingUntil ? `예약 ${formatDate(offer.bookingUntil)}` : formatDate(offer.endDate)}</span>{offer.travelUntil && <p className="comparison-secondary">이용 {formatDate(offer.travelUntil)}까지</p>}</td>)}
-              </tr>
-              <tr><th scope="row">지역</th>{offers.map(offer => <td key={offer.id}>{offer.location || offer.regions.join(", ")}</td>)}</tr>
-              <tr><th scope="row">준비물</th>{offers.map(offer => <td key={offer.id}>{offer.documents.length ? <ul className="comparison-documents">{offer.documents.map((document, index) => <li key={index}>{document}</li>)}</ul> : "공식 안내에서 확인"}</td>)}</tr>
-              <tr>
-                <th scope="row">상태</th>
-                {offers.map(offer => { const status = getOfferStatus(offer, now); return <td key={offer.id}><span className={`comparison-status comparison-status-${status}`}><i aria-hidden="true" />{statusNames[status]}</span>{status === "uncertain" && <p className="comparison-secondary">날짜나 조건을 출처에서 확인해 주세요.</p>}{status === "expired" && <p className="comparison-secondary">종료된 행사예요.</p>}</td>; })}
-              </tr>
-              <tr>
-                <th scope="row">출처</th>
-                {offers.map(offer => <td key={offer.id}><a className="comparison-source" href={offer.sourceUrl} target="_blank" rel="noopener noreferrer" aria-label={`${offer.brand} ${offer.sourceType === "official" ? "공식 안내" : "출처"} 새 창 열기`}>{offer.sourceType === "official" ? "공식 안내" : offer.sourceType === "news" ? "관련 보도" : "참고 자료"}<ExternalLink size={15} aria-hidden="true" /></a><p className="comparison-verified">{formatDate(offer.verifiedAt.slice(0, 10))} 확인</p></td>)}
-              </tr>
-            </tbody>
-          </table>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
+              <TableRow>
+                <TableHead scope="row">혜택</TableHead>
+                {offers.map(offer => <TableCell key={offer.id}><strong className="comparison-benefit">{offer.priceLabel}</strong>{offer.summary !== offer.priceLabel && <p className="comparison-secondary">{offer.summary}</p>}</TableCell>)}
+              </TableRow>
+              <TableRow><TableHead scope="row">동반 조건</TableHead>{offers.map(offer => <TableCell key={offer.id}>{offer.companion}</TableCell>)}</TableRow>
+              <TableRow>
+                <TableHead scope="row">마감일</TableHead>
+                {offers.map(offer => <TableCell key={offer.id}><span>{offer.bookingUntil ? `예약 ${formatDate(offer.bookingUntil)}` : formatDate(offer.endDate)}</span>{offer.travelUntil && <p className="comparison-secondary">이용 {formatDate(offer.travelUntil)}까지</p>}</TableCell>)}
+              </TableRow>
+              <TableRow><TableHead scope="row">지역</TableHead>{offers.map(offer => <TableCell key={offer.id}>{offer.location || offer.regions.join(", ")}</TableCell>)}</TableRow>
+              <TableRow><TableHead scope="row">준비물</TableHead>{offers.map(offer => <TableCell key={offer.id}>{offer.documents.length ? <ul className="comparison-documents">{offer.documents.map((document, index) => <li key={index}>{document}</li>)}</ul> : "공식 안내에서 확인"}</TableCell>)}</TableRow>
+              <TableRow>
+                <TableHead scope="row">상태</TableHead>
+                {offers.map(offer => { const status = getOfferStatus(offer, now); return <TableCell key={offer.id}><span className={`comparison-status comparison-status-${status}`}><i aria-hidden="true" />{statusNames[status]}</span>{status === "uncertain" && <p className="comparison-secondary">날짜나 조건을 출처에서 확인해 주세요.</p>}{status === "expired" && <p className="comparison-secondary">종료된 행사예요.</p>}</TableCell>; })}
+              </TableRow>
+              <TableRow>
+                <TableHead scope="row">출처</TableHead>
+                {offers.map(offer => <TableCell key={offer.id}><a className="comparison-source" href={offer.sourceUrl} target="_blank" rel="noopener noreferrer" aria-label={`${offer.brand} ${offer.sourceType === "official" ? "공식 안내" : "출처"} 새 창 열기`}>{offer.sourceType === "official" ? "공식 안내" : offer.sourceType === "news" ? "관련 보도" : "참고 자료"}<ExternalLink size={15} aria-hidden="true" /></a><p className="comparison-verified">{formatDate(offer.verifiedAt.slice(0, 10))} 확인</p></TableCell>)}
+              </TableRow>
+            </TableBody>
+          </Table>
         </div>
         <footer className="comparison-footer">
           <p>세부 이용 조건은 각 혜택의 상세 안내에서 확인해요.</p>

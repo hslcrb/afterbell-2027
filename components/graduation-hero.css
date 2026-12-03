@@ -1,0 +1,74 @@
+.afterglow-hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 660px;
+  padding: 44px 28px 96px;
+  overflow: hidden;
+  color: #f5f3ef;
+  background: #08080b;
+}
+.afterglow-atmosphere { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(ellipse at 50% 108%, #7a465236, #33284029 35%, #08080b 74%); }
+.afterglow-rays { position: absolute; inset: 0; opacity: .94; }
+.afterglow-rays[data-render-state="pending"], .afterglow-rays[data-render-state="fallback"] { opacity: 0; }
+.afterglow-shade { position: absolute; inset: 0; background: linear-gradient(180deg, #08080b 0%, #08080b20 25%, transparent 57%, #08080b2b 80%, #08080b 100%), radial-gradient(ellipse at center 39%, #08080b00 25%, #08080b30 65%, #08080ba6); }
+.afterglow-content { width: min(100%, 1400px); display: flex; flex-direction: column; align-items: center; text-align: center; }
+.afterglow-date { display: flex; align-items: center; gap: 9px; min-height: 28px; padding: 5px 12px; font-size: 12px; font-weight: 500; color: #c4bfd3; border: 1px solid #f4f0ff1b; border-radius: 100px; background: #f4f0ff05; backdrop-filter: blur(12px); }
+.afterglow-date svg { color: #c2b9d8; }
+.afterglow-date time { font-variant-numeric: tabular-nums; }
+.afterglow-date > span { border-left: 1px solid #f4f0ff28; padding-left: 9px; }
+.afterglow-content h1 { margin: 18px 0 0; font-size: clamp(28px, 3.3vw, 42px); line-height: 1.25; font-weight: 540; letter-spacing: -.045em; color: #e8e5e9; text-wrap: balance; }
+.afterglow-day { display: flex; align-items: baseline; justify-content: center; gap: .025em; margin: 9px 0 16px; font-size: clamp(190px, 21vw, 288px); line-height: .98; letter-spacing: -.078em; font-variant-numeric: tabular-nums; white-space: nowrap; text-shadow: 0 5px 45px #08080b2e; }
+.afterglow-day strong { font: inherit; font-weight: 710; }
+.afterglow-day-prefix { display: flex; align-items: baseline; gap: .06em; font-size: .335em; font-weight: 380; letter-spacing: -.065em; color: #b7b0c7; }
+.afterglow-day-prefix > span { font-size: .76em; font-weight: 300; position: relative; top: -.06em; }
+.afterglow-day.is-graduated { font-size: clamp(65px, 10vw, 150px); min-height: 255px; align-items: center; letter-spacing: -.07em; }
+.afterglow-clock { display: flex; align-items: center; justify-content: center; gap: 19px; min-height: 30px; color: #dfd9e7; }
+.afterglow-clock-label { font-size: 12px; color: #a49cac; }
+.afterglow-clock-parts { display: flex; gap: 17px; }
+.afterglow-clock-parts > span { display: flex; align-items: baseline; gap: 4px; }
+.afterglow-clock-parts b { font-size: 20px; line-height: 1; font-weight: 580; font-variant-numeric: tabular-nums; letter-spacing: -.03em; }
+.afterglow-clock-parts small { font-size: 11px; color: #a49cac; }
+.afterglow-actions { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 28px; }
+.afterglow-explore.interactive-button { min-height: 50px; min-width: 210px; padding: 0 28px; background: #f3f0ed; color: #17141c; border-color: #fff4; font-size: 14px; box-shadow: 0 5px 36px #f1d7ce10; }
+.afterglow-share { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 50px; padding: 0 20px; font-size: 13px; font-weight: 550; color: #e4dfe8; border: 1px solid #e7dcec2b; border-radius: 100px; background: #ffffff06; backdrop-filter: blur(12px); transition: border-color .2s ease, background .2s ease; }
+.afterglow-share:hover { background: #ffffff0d; border-color: #e7dcec66; }
+.afterglow-footer { position: absolute; bottom: 26px; left: max(28px, calc((100% - 1400px) / 2)); right: max(28px, calc((100% - 1400px) / 2)); display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.afterglow-footer p { margin: 0; font-size: 11px; line-height: 1.65; color: #938999; }
+.afterglow-footer p > span { margin-left: 12px; color: #756d7e; }
+.afterglow-playback { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 0 12px; border-radius: 100px; border: 1px solid #e7dcec14; font-size: 11px; color: #aaa1b5; background: #08080b50; white-space: nowrap; }
+.afterglow-playback:hover:not(:disabled) { color: #e8e1ef; border-color: #e7dcec38; }
+.afterglow-playback:disabled { cursor: default; opacity: 1; }
+.afterglow-hero button:focus-visible { outline: 2px solid #e9cffd; outline-offset: 5px; }
+@media (max-width: 700px) {
+  .afterglow-hero { min-height: 620px; padding: 40px 20px 112px; }
+  .afterglow-content h1 { margin-top: 18px; font-size: 31px; }
+  .afterglow-day { margin: 20px 0 22px; font-size: clamp(142px, 44vw, 210px); line-height: .98; gap: .025em; }
+  .afterglow-day.is-graduated { min-height: 185px; font-size: clamp(55px, 13vw, 80px); }
+  .afterglow-clock { flex-direction: column; gap: 10px; }
+  .afterglow-clock-label { font-size: 11px; }
+  .afterglow-clock-parts { gap: 17px; }
+  .afterglow-clock-parts b { font-size: 18px; }
+  .afterglow-actions { margin-top: 27px; gap: 10px; }
+  .afterglow-explore.interactive-button { min-width: 205px; min-height: 48px; padding: 0 20px; }
+  .afterglow-share { min-height: 48px; width: 48px; padding: 0; }
+  .afterglow-share > span { display: none; }
+  .afterglow-footer { bottom: 18px; left: 20px; right: 20px; align-items: flex-end; gap: 10px; }
+  .afterglow-footer p { font-size: 10px; }
+  .afterglow-footer p > span { display: block; margin-left: 0; }
+  .afterglow-playback { font-size: 10px; padding: 0 9px; }
+  .afterglow-shade { background: linear-gradient(180deg, #08080b 0%, #08080b20 24%, transparent 57%, #08080b26 75%, #08080b 100%); }
+}
+@media (max-width: 359px) {
+  .afterglow-hero { min-height: 590px; padding-left: 16px; padding-right: 16px; }
+  .afterglow-content h1 { font-size: 28px; }
+  .afterglow-date { font-size: 11px; }
+  .afterglow-explore.interactive-button { min-width: 186px; padding: 0 16px; font-size: 13px; }
+  .afterglow-footer { left: 16px; right: 16px; }
+  .afterglow-clock-parts { gap: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .afterglow-share { transition: none; }
+}

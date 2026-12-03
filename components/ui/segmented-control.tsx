@@ -58,8 +58,8 @@ export function SegmentedControl({ value, options, onChange, label, className }:
 
   function handleKey(event: KeyboardEvent<HTMLButtonElement>, index: number) {
     let next = index;
-    if (event.key === "ArrowRight") next = (index + 1) % options.length;
-    else if (event.key === "ArrowLeft") next = (index - 1 + options.length) % options.length;
+    if ((event.key === "ArrowRight" || event.key === "ArrowDown")) next = (index + 1) % options.length;
+    else if ((event.key === "ArrowLeft" || event.key === "ArrowUp")) next = (index - 1 + options.length) % options.length;
     else if (event.key === "Home") next = 0;
     else if (event.key === "End") next = options.length - 1;
     else return;

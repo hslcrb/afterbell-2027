@@ -1,38 +1,40 @@
-# After Bell design direction
+# After Bell · light after the bell
 
-After Bell is a shared post-exam field guide. Its defining object is the final school bell, expressed as a graduation ticket with a large live day count and a dated tear-off stub. The most expressive moment belongs to this ticket; the offer directory stays quiet, compact, and usable.
+## 2026-12-03 complete visual rebuild
 
-## Tokens
+The user requested a complete replacement of the ticket interface, assembled from existing 21st.dev components with limited adaptations. This direction supersedes the earlier ticket/stub design. The audience remains Korean students choosing post-exam experiences together.
 
-- Midnight: `#080f21`, the dark canvas.
-- Indigo surface: `#111b33`, readable card surfaces.
-- Ice: `#f1f4ff`, primary text.
-- Periwinkle: `#a9b7ff`, graduation and navigation.
-- Coral: `#ffab91`, deadlines and selected details.
-- Azure: `#5cbcfb`, informational cues.
+## Compact token system
 
-Wanted Sans carries Korean copy and display numerals. System Korean sans fonts provide an immediate fallback. Numerals use tabular spacing without a separate monospace font. Display sizes, weight, and deliberate negative space establish hierarchy.
+- Carbon `#08080b`: uninterrupted dark canvas.
+- Graphite `#121216`: quiet offer and control surfaces.
+- Chalk `#f5f3ef`: readable text and primary actions.
+- Silver `#9a9aab`: secondary information.
+- Dawn `#f5c39c`: warm small accents and deadlines.
+- Haze `#b9adff`: light within the hero shader, not a repeated card theme.
 
-## Layout
+Wanted Sans handles Korean headings and large tabular countdown numerals. Content is left aligned; the immersive graduation stage is centered. Body copy stays at 14–16px, with 44px or larger primary controls.
 
-A narrow wordmark and share navigation introduce one full-width graduation ticket. The ticket pairs an oversized left-aligned day count with a light lavender dated stub. Time is presented as hours, minutes, seconds below the day count, with a precise statement that the countdown ends at midnight on January 8 in Korea.
+## Composition
 
-The directory starts with a short heading and live availability count. Category tabs precede a search field, regional control, and sort control. Useful offer cards lead with a recognizable brand, a clear price or discount, and the deadline. An accessible dialog reveals eligibility, companions, required documents, and primary links. A mobile bottom rail gives access to saved benefits without shrinking the cards.
+A full-width God Rays shader turns the graduation countdown into a luminous stage. A compact wordmark and floating navigation sit above it. The actual graduation date and remaining time stay explicit, while server-rendered text appears before the shader initializes.
 
-## Review and decisions
+The stage flows into a small selection of real, currently available experiences. The directory changes rhythm: a narrow category/filter rail at left and a search/sort toolbar with a two-column offer collection at right. A list option supports quicker scanning. Mobile uses a compact category strip, expandable filters, one-column offers and floating bottom navigation.
 
-A generic neon-accent dashboard was rejected in favour of a physical graduation-ticket metaphor. The light ticket stub is a supporting accent inside an otherwise dark interface, not an alternate light theme. Decorative statistics and background gradients were removed. There is one short entrance for the main ticket; motion elsewhere follows user input. No unverified placeholder offers are rendered. Every offer retains its evidence type, last-check date, and link.
+Offer cards are quiet brand-and-benefit surfaces with pointer-following light. A right-edge detail sheet shows practical terms. Comparison is a large readable table. No ticket perforations, dated stubs or barcodes remain.
 
-Keyboard focus, dialog focus trapping, Escape dismissal, reduced-motion preferences, compact mobile controls, local-only bookmarks, and share/copy fallbacks are part of the baseline. Calendar-day calculations and expiry checks use Korea time.
+## Existing components, adapted
 
-## 2026-12-03 UX refinement
+- Paper Design God Rays: actual shader code and lifecycle, with palette and motion controls adapted.
+- Motion Primitives Spotlight and Dock: pointer-following card light and navigation magnification.
+- Magic UI Interactive Hover Button: primary action transition.
+- Search Toolbar Page Header: search, status/sort controls and grid/list composition.
+- Existing 21st.dev Segmented Tabs and Filter Toolbar: moved into the new rail and toolbar hierarchy.
 
-The graduation ticket remains the visual anchor. The directory now makes the decision path explicit: find, narrow, compare and share. Current availability is the default collection rather than a mixture of verified and uncertain offers.
+Source versions and licenses are recorded separately. Catalog demo data never enters the benefits dataset.
 
-21st.dev Segmented Tabs informs the moving selected indicator and keyboard navigation; Filter Toolbar informs removable conditions and focus recovery. Both are adapted to native controls, existing Motion and the established palette. No new theme or UI framework replaces the product's visual language.
+## Review against the brief
 
-Search and filters expose their scope through removable chips and a result badge. Mobile controls use 44px targets, search/select inputs use 16px text and actual offer conditions use 14px body text. The filter panel collapses on smaller screens instead of shrinking each control.
+The rebuild changes the hero object, navigation, layout rhythm, cards, details and comparison surfaces. Shader motion supplies the expressive moment; reading and choosing remain calm. The luminous stage expresses the last school bell and the time before graduation.
 
-Comparison is an explicit choice of up to three benefits. It compares benefits, companions, dates, locations, documents and source state without inventing a common price for coupons and tickets. A selected tray keeps these choices available while browsing. Its placement and page padding reserve space for mobile navigation.
-
-Shared collections encode verified public offer IDs, so two people see the same candidates without sharing local bookmarks. An explicit save action copies a received collection into local favorites. The second-by-second countdown is isolated from discovery state. Core hero content stays visible in server HTML before JavaScript finishes.
+Source-backed benefits, KST status calculation, list-sharing IDs, bookmarks and browser-back behavior stay intact. Shader rendering is isolated from the clock, pauses offscreen or in hidden tabs, respects reduced motion and has a non-WebGL fallback. Visible controls allow motion to stop.
