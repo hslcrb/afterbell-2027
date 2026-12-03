@@ -7,6 +7,7 @@ export default defineConfig({
     compatibilityDate: "2026-12-03",
     compatibilityFlags: ["nodejs_compat"],
     workersDev: true,
+    domains: ["afterbell.rhee.life"],
     observability: { enabled: true },
     assets: {
       htmlHandling: "none",

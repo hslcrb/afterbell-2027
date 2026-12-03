@@ -77,7 +77,7 @@
 | 스트릿 스트릿 수험생 혜택 | 음료 1잔 무료 | 2026-11-30 | 공식 안내 | [상미당 공식 뉴스룸](https://www.smdnewsroom.co.kr/라그릴리아·스트릿-수능-수험생-응원-프로모션-진/) |
 | 63 레스토랑 63 레스토랑 수험생 혜택 | 지정 코스 40% | 2026-11-30 | 언론 보도 | [KB국민은행 KB의 생각](https://kbthink.com/life/card/2026-csat-discounts.html) |
 | 하이서울유스호스텔 하이서울유스호스텔 수험생 혜택 | 객실 50% | 2026-11-30 | 공식 안내 | [하이서울유스호스텔 공식 공지](https://hiseoulyh.com/bbs/board.php?bo_table=notice&sca=공지&wr_id=2375) |
-| 애슐리퀸즈 애슐리퀸즈 수험생 혜택 | 19,900원 | 2026-11-30 | 언론 보도 | [애슐리 공식 계정 게시물 공개 인덱스](https://www.instagram.com/p/Df3S5_YgQCv/) |
+| 애슐리퀸즈 애슐리퀸즈 수험생 혜택 | 19,900원 | 2026-11-30 | 참고 자료 | [애슐리 공식 계정 게시물 공개 인덱스](https://www.instagram.com/p/Df3S5_YgQCv/) |
 | 샤브올데이 샤브올데이 수험생 혜택 | 13,900원 | 2026-11-22 | 언론 보도 | [연합뉴스 외식업계 발표 보도](https://www.yna.co.kr/view/AKR20261118058400030) |
 | 도미노피자 도미노피자 수험생 혜택 | 포장 50% | 2026-11-22 | 공식 안내 | [도미노피자 공식 이벤트 / 연합뉴스](https://web.dominos.co.kr/event/viewHtml?gubun=E0200&seq=2493) |
 | 동대문엽기떡볶이 동대문엽기떡볶이 수험생 혜택 | 14,000원 쿠폰 추첨 | 2026-11-22 | 언론 보도 | [KB국민은행 KB의 생각](https://kbthink.com/life/card/2026-csat-discounts.html) |
