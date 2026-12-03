@@ -41,7 +41,7 @@ option{background:var(--surface);color:var(--text)}
 .page-shell{max-width:1376px;margin:auto;padding:44px 40px 0}
 
 .graduation-hero{display:grid;grid-template-columns:minmax(0,1fr) 1px 260px;min-height:438px;border:1px solid #a9b7ff24;border-radius:24px;position:relative;isolation:isolate;overflow:hidden;background:#111a32;box-shadow:0 16px 50px #02061525}
-.countdown-ticket{padding:30px 40px 30px;position:relative;overflow:hidden}
+.countdown-ticket{padding:30px 40px 30px;position:relative;overflow:hidden;container-type:inline-size}
 .countdown-ticket:before{content:'';position:absolute;width:700px;height:700px;border:1px solid #a9b7ff0c;border-radius:50%;top:-270px;right:-50px;z-index:-1}
 .countdown-ticket:after{content:'';position:absolute;width:520px;height:520px;border:1px solid #a9b7ff0c;border-radius:50%;top:-180px;right:40px;z-index:-1}
 .hero-topline{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:11px}
@@ -562,10 +562,11 @@ to{opacity:1;transform:translateY(0)}
   .class-year svg { width: 15px; height: 15px; }
   .live-label { display: none; }
   .countdown-ticket h1 { font-size: 20px; line-height: 1.45; letter-spacing: -.7px; margin-top: 24px; }
-  .countdown-display { height: 165px; gap: 3px; letter-spacing: -8px; flex: 1; }
-  .countdown-display strong { font-size: 152px; letter-spacing: -12px; transform: none; }
-  .day-prefix { font-size: 66px; letter-spacing: -6px; gap: 2px; margin-top: 8px; }
-  .day-prefix span { font-size: 52px; }
+  /* Size the whole D-day lockup from the left ticket, excluding its fixed stub. */
+  .countdown-display { height: 165px; gap: .015em; font-size: clamp(72px, 58cqw, 152px); letter-spacing: 0; flex: 1; }
+  .countdown-display strong { font-size: 1em; letter-spacing: -.075em; transform: none; }
+  .day-prefix { font-size: .43em; letter-spacing: -.06em; gap: .02em; margin-top: .1em; }
+  .day-prefix span { font-size: .8em; }
   .countdown-display.is-complete { font-size: 42px; height: 150px; letter-spacing: -2px; white-space: normal; }
   .hero-bottomline { margin-top: 8px; display: block; }
   .hero-directory-link { display: none; }
@@ -699,9 +700,6 @@ to{opacity:1;transform:translateY(0)}
   .countdown-ticket { padding: 19px 16px 21px; }
   .countdown-ticket h1 { font-size: 17px; margin-top: 25px; }
   .countdown-display { height: 145px; }
-  .countdown-display strong { font-size: 128px; letter-spacing: -10px; }
-  .day-prefix { font-size: 52px; letter-spacing: -4px; gap: 0; }
-  .day-prefix span { font-size: 42px; }
   .graduation-stub { padding: 19px 12px 15px; }
   .stub-date strong { font-size: 33px; }
   .stub-message p { font-size: 14px; }
@@ -720,9 +718,6 @@ to{opacity:1;transform:translateY(0)}
   .graduation-hero { grid-template-columns: minmax(0, 1fr) 1px 105px; }
   .countdown-ticket { padding-left: 13px; padding-right: 13px; }
   .countdown-ticket h1 { font-size: 16px; }
-  .countdown-display strong { font-size: 112px; letter-spacing: -9px; }
-  .day-prefix { font-size: 45px; }
-  .day-prefix span { font-size: 35px; }
   .stub-date strong { font-size: 29px; }
   .stub-message p { font-size: 12px; }
   .stub-top svg { display: none; }
