@@ -24,3 +24,15 @@ The directory starts with a short heading and live availability count. Category 
 A generic neon-accent dashboard was rejected in favour of a physical graduation-ticket metaphor. The light ticket stub is a supporting accent inside an otherwise dark interface, not an alternate light theme. Decorative statistics and background gradients were removed. There is one short entrance for the main ticket; motion elsewhere follows user input. No unverified placeholder offers are rendered. Every offer retains its evidence type, last-check date, and link.
 
 Keyboard focus, dialog focus trapping, Escape dismissal, reduced-motion preferences, compact mobile controls, local-only bookmarks, and share/copy fallbacks are part of the baseline. Calendar-day calculations and expiry checks use Korea time.
+
+## 2026-12-03 UX refinement
+
+The graduation ticket remains the visual anchor. The directory now makes the decision path explicit: find, narrow, compare and share. Current availability is the default collection rather than a mixture of verified and uncertain offers.
+
+21st.dev Segmented Tabs informs the moving selected indicator and keyboard navigation; Filter Toolbar informs removable conditions and focus recovery. Both are adapted to native controls, existing Motion and the established palette. No new theme or UI framework replaces the product's visual language.
+
+Search and filters expose their scope through removable chips and a result badge. Mobile controls use 44px targets, search/select inputs use 16px text and actual offer conditions use 14px body text. The filter panel collapses on smaller screens instead of shrinking each control.
+
+Comparison is an explicit choice of up to three benefits. It compares benefits, companions, dates, locations, documents and source state without inventing a common price for coupons and tickets. A selected tray keeps these choices available while browsing. Its placement and page padding reserve space for mobile navigation.
+
+Shared collections encode verified public offer IDs, so two people see the same candidates without sharing local bookmarks. An explicit save action copies a received collection into local favorites. The second-by-second countdown is isolated from discovery state. Core hero content stays visible in server HTML before JavaScript finishes.
