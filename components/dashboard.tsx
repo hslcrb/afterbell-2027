@@ -323,7 +323,7 @@ export default function Dashboard({ initialBenefits: offers, initialNow }: { ini
               <div className="directory-toolbar">
                 <div className="search-controls">
                   <div className="search-box"><Search size={20} /><input ref={searchInput} type="search" value={filters.query} onChange={event => update("query", event.target.value)} placeholder="브랜드, 혜택, 지역 검색" aria-label="혜택 검색" maxLength={200} autoComplete="off" />{filters.query ? <button onClick={() => update("query", "")} aria-label="검색어 지우기"><X size={17} /></button> : <kbd>/</kbd>}</div>
-                  <button className={cls("mobile-filter-button", filtersOpen && "is-active")} aria-expanded={filtersOpen} aria-controls="advanced-filters" onClick={() => setFiltersOpen(!filtersOpen)}><SlidersHorizontal size={18} /><span>필터</span>{activeFilters.length > 0 && <b>{activeFilters.length}</b>}</button>
+                  <button className={cls("mobile-filter-button", filtersOpen && "is-active")} aria-label={activeFilters.length > 0 ? `혜택 필터 ${activeFilters.length}개 적용 중` : "혜택 필터"} aria-expanded={filtersOpen} aria-controls="advanced-filters" onClick={() => setFiltersOpen(!filtersOpen)}><SlidersHorizontal size={18} /><span>필터</span>{activeFilters.length > 0 && <b>{activeFilters.length}</b>}</button>
                   <div className="view-switch" role="group" aria-label="목록 보기 방식"><button aria-label="카드로 보기" aria-pressed={view === "grid"} onClick={() => setView("grid")}><LayoutGrid size={17} /></button><button aria-label="리스트로 보기" aria-pressed={view === "list"} onClick={() => setView("list")}><List size={18} /></button></div>
                 </div>
                 <div className={cls("advanced-filters", filtersOpen && "is-open")} id="advanced-filters">
