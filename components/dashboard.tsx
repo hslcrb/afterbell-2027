@@ -254,7 +254,7 @@ export default function Dashboard({ initialBenefits, initialNow }: { initialBene
 
   return <>
     <a className="skip-link" href="#benefits">혜택 목록으로 건너뛰기</a>
-    <header className="site-header" id="top"><div className="header-content"><Brandmark /><nav aria-label="주요 메뉴"><a href="#benefits" className="nav-directory">혜택 둘러보기</a><button className={`nav-saved ${quick === "saved" ? "is-active" : ""}`} onClick={() => { setQuick(quick === "saved" ? "all" : "saved"); document.getElementById("benefits")?.scrollIntoView({ behavior: reducedMotion ? "instant" : "smooth" }); }}><Bookmark size={17} />찜한 혜택<span>{savedIds.length}</span></button><button className="header-share" onClick={() => share()}><Share2 size={16} /><span>친구에게 공유</span></button></nav></div></header>
+    <header className="site-header" id="top"><div className="header-content"><Brandmark /><nav aria-label="주요 메뉴"><a href="#benefits" className="nav-directory">혜택 둘러보기</a><button className={`nav-saved ${quick === "saved" ? "is-active" : ""}`} onClick={() => { setQuick(quick === "saved" ? "all" : "saved"); document.getElementById("benefits")?.scrollIntoView({ behavior: reducedMotion ? "instant" : "smooth" }); }}><Bookmark size={17} />찜한 혜택<span>{savedIds.length}</span></button><button className="header-share" onClick={() => share()} aria-label="친구에게 공유"><Share2 size={16} /><span>친구에게 공유</span></button></nav></div></header>
     <main className="page-shell">
       <motion.section className="graduation-hero" aria-labelledby="countdown-title" initial={reducedMotion ? false : { opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.65, ease: [0.2, 0.75, 0.25, 1] }}>
         <div className="countdown-ticket">
