@@ -1,0 +1,3407 @@
+[
+  {
+    "id": "everland",
+    "brand": "에버랜드",
+    "title": "수험생 종일권",
+    "category": "놀이공원",
+    "regions": [
+      "경기",
+      "수도권"
+    ],
+    "location": "경기 용인",
+    "summary": "본인 20,000원 · 동반 3명 각 30,000원",
+    "priceLabel": "20,000원",
+    "price": 20000,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-11",
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "최대 3명, 1인 30,000원",
+    "documents": [
+      "수능 수험표 또는 수시 합격증 등 수험생 증빙",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "스마트예약으로 사전 신청 후 현장에서 수험생 증빙과 신분증 확인",
+    "sourceUrl": "https://www.witheverland.com/427946",
+    "sourceName": "에버랜드 공식 보도자료",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "방문일 운영시간과 예약 가능 여부를 확인하세요.",
+    "featured": true,
+    "tags": [
+      "테마파크",
+      "경기 용인",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "lotteworld-seoul",
+    "brand": "롯데월드 어드벤처",
+    "title": "잠실 종합이용권",
+    "category": "놀이공원",
+    "regions": [
+      "서울",
+      "수도권"
+    ],
+    "location": "서울 송파",
+    "summary": "수험생 종합이용권 27,000원",
+    "priceLabel": "27,000원",
+    "price": 27000,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "현장 매표소에서 수험표와 신분증 제시",
+    "sourceUrl": "https://lotteworldrecruit.tistory.com/entry/수능-끝-롯데월드-할인-시작-예비-27학번은-‘2만-7천원’-롯데월드-수험생-대상-특별-할인-이벤트-4개-사업장서-진행",
+    "sourceName": "롯데월드 공식 채용 블로그 보도자료",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": true,
+    "tags": [
+      "테마파크",
+      "서울 송파",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "lotteworld-busan",
+    "brand": "롯데월드 어드벤처 부산",
+    "title": "부산 종합이용권",
+    "category": "놀이공원",
+    "regions": [
+      "부산"
+    ],
+    "location": "부산 기장",
+    "summary": "수험생 종합이용권 20,000원",
+    "priceLabel": "20,000원",
+    "price": 20000,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "현장 매표소에서 수험표와 신분증 제시",
+    "sourceUrl": "https://lotteworldrecruit.tistory.com/entry/수능-끝-롯데월드-할인-시작-예비-27학번은-‘2만-7천원’-롯데월드-수험생-대상-특별-할인-이벤트-4개-사업장서-진행",
+    "sourceName": "롯데월드 공식 채용 블로그 보도자료",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "테마파크",
+      "부산 기장",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "seoulland",
+    "brand": "서울랜드",
+    "title": "본인·친구까지 종일권",
+    "category": "놀이공원",
+    "regions": [
+      "경기",
+      "수도권"
+    ],
+    "location": "경기 과천",
+    "summary": "본인과 동반 2명 각각 20,500원",
+    "priceLabel": "20,500원",
+    "price": 20500,
+    "originalPrice": 52000,
+    "discountPercent": null,
+    "startDate": "2026-11-01",
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반 2명까지 동일가 20,500원",
+    "documents": [
+      "수험표·접수증·수시 합격증 중 원본 1종",
+      "신분증(학생증·청소년증 가능)"
+    ],
+    "conditions": [
+      "제휴카드·다른 쿠폰과 중복 할인 불가"
+    ],
+    "howTo": "현장 매표소에서 원본 증빙 제시",
+    "sourceUrl": "https://seoulland.co.kr/?idx=438&p=40_view",
+    "sourceName": "서울랜드 공식 프로모션",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "페이지 내 오래된 이미지 대체텍스트(18,500원)가 아닌 현재 본문 가격표 20,500원을 적용했습니다.",
+    "featured": true,
+    "tags": [
+      "테마파크",
+      "경기 과천",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "legoland",
+    "brand": "레고랜드 코리아",
+    "title": "고생했수능",
+    "category": "놀이공원",
+    "regions": [
+      "강원"
+    ],
+    "location": "강원 춘천",
+    "summary": "본인 입장권 40% · 동반 3명 30% 할인",
+    "priceLabel": "40% 할인",
+    "price": null,
+    "originalPrice": null,
+    "discountPercent": 40,
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-18",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반 최대 3명 30% 할인",
+    "documents": [
+      "수험표 또는 수시·논술·원서 접수 관련 인정 증빙",
+      "신분증"
+    ],
+    "conditions": [
+      "현장 결제 전용",
+      "다른 쿠폰·할인 중복 불가",
+      "기프트숍 세일 상품 제외"
+    ],
+    "howTo": "방문 당일 매표소·이용 매장에서 증빙 제시",
+    "sourceUrl": "https://legoland.kr/티켓요금할인/제휴프로모션/고생했수능/",
+    "sourceName": "레고랜드 공식 프로모션",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "기프트숍 정가 상품 및 파크 식음료 10% 추가 혜택. 공식 상세 본문 최신 시작일은 11월 20일입니다.",
+    "featured": false,
+    "tags": [
+      "테마파크",
+      "강원 춘천",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "sealife-coex",
+    "brand": "씨라이프 코엑스 아쿠아리움",
+    "title": "수험생 반값 입장",
+    "category": "놀이공원",
+    "regions": [
+      "서울",
+      "수도권"
+    ],
+    "location": "서울 강남",
+    "summary": "입장 17,500원 · 기프트숍 20% 할인",
+    "priceLabel": "17,500원",
+    "price": 17500,
+    "originalPrice": 35000,
+    "discountPercent": 50,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-18",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표"
+    ],
+    "conditions": [
+      "본인 한정",
+      "현장 결제 전용",
+      "기프트숍 타 할인 중복 불가"
+    ],
+    "howTo": "현장 매표소에서 수험표 제시 후 결제",
+    "sourceUrl": "https://www.visitsealife.com/coex-seoul/whats-inside/events/ksat-promotion/",
+    "sourceName": "씨라이프 코엑스 공식 행사",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "아쿠아리움",
+      "서울 강남",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "sealife-busan",
+    "brand": "씨라이프 부산 아쿠아리움",
+    "title": "수험생 반값 입장",
+    "category": "놀이공원",
+    "regions": [
+      "부산"
+    ],
+    "location": "부산 해운대",
+    "summary": "입장 16,000원 · 기프트숍 10% 할인",
+    "priceLabel": "16,000원",
+    "price": 16000,
+    "originalPrice": 32000,
+    "discountPercent": 50,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-18",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표"
+    ],
+    "conditions": [
+      "본인 한정",
+      "현장 결제 전용",
+      "기프트숍 타 할인 중복 불가"
+    ],
+    "howTo": "현장 매표소에서 수험표 제시 후 결제",
+    "sourceUrl": "https://www.visitsealife.com/busan/whats-inside/events/ksatexam/",
+    "sourceName": "씨라이프 부산 공식 행사",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "아쿠아리움",
+      "부산 해운대",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "koreanfolk",
+    "brand": "한국민속촌",
+    "title": "행운가득 합격기원",
+    "category": "놀이공원",
+    "regions": [
+      "경기",
+      "수도권"
+    ],
+    "location": "경기 용인",
+    "summary": "수험생 행사 입장권 15,000원",
+    "priceLabel": "15,000원",
+    "price": 15000,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-13",
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "공식 이달의 할인에서 행사 상세 확인 후 현장 구매",
+    "sourceUrl": "https://www.koreanfolk.co.kr/discount",
+    "sourceName": "한국민속촌 공식 이달의 할인",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "needs-check",
+    "notes": "현재 공식 목록·배너는 11/13~12/31로 표시됩니다. 별도의 이전 상세 페이지에는 11/19~11/30이 남아 있어 증빙·종료일은 방문 전 행사 상세로 재확인해야 합니다.",
+    "featured": false,
+    "tags": [
+      "테마파크",
+      "경기 용인",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "gyeongjuworld",
+    "brand": "경주월드",
+    "title": "수험생 & 부모님 우대",
+    "category": "놀이공원",
+    "regions": [
+      "경북"
+    ],
+    "location": "경북 경주",
+    "summary": "본인 24,000원 · 부모님 각 27,000원",
+    "priceLabel": "24,000원",
+    "price": 24000,
+    "originalPrice": 47000,
+    "discountPercent": null,
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "부모님 2명까지 각 27,000원",
+    "documents": [
+      "2027학년도 수험표 또는 2026년 수시 접수·합격·예비합격증",
+      "신분증",
+      "부모님 동반 시 가족관계 증빙"
+    ],
+    "conditions": [],
+    "howTo": "현장 매표소 제시",
+    "sourceUrl": "https://release.gjw.co.kr/Contents/contents.php?cmsNo=DA0400/view/376",
+    "sourceName": "경주월드 공식 우대혜택",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "현재 열린 공식 상세의 12/2 시작일 적용. 검색 캐시의 이전 시작일과 다릅니다.",
+    "featured": false,
+    "tags": [
+      "테마파크",
+      "경북 경주",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "sehwa",
+    "brand": "세화미술관",
+    "title": "게오르그 바젤리츠 무료 관람",
+    "category": "공연·전시",
+    "regions": [
+      "서울",
+      "수도권"
+    ],
+    "location": "서울 종로",
+    "summary": "본인 + 동반 1인 무료",
+    "priceLabel": "무료",
+    "price": 0,
+    "originalPrice": null,
+    "discountPercent": 100,
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-27",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반 1인 무료",
+    "documents": [
+      "실물 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [
+      "온라인 예매 적용 불가",
+      "다른 할인 중복 불가"
+    ],
+    "howTo": "현장 매표소에서 수험생과 동반인 동시 발권",
+    "sourceUrl": "https://sehwamuseum.org/2026-세화미술관-수능-수험생-무료-관람-안내/",
+    "sourceName": "세화미술관 공식 공지",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "화~일 11:00~19:00, 월요일 휴관",
+    "featured": true,
+    "tags": [
+      "전시·공연",
+      "서울 종로",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "namjune",
+    "brand": "백남준아트센터",
+    "title": "뮤지엄숍 할인·노트 증정",
+    "category": "공연·전시",
+    "regions": [
+      "경기",
+      "수도권"
+    ],
+    "location": "경기 용인",
+    "summary": "뮤지엄숍 10% · 노트 선착순 1권",
+    "priceLabel": "10% 할인",
+    "price": null,
+    "originalPrice": null,
+    "discountPercent": 10,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-27",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표"
+    ],
+    "conditions": [
+      "노트 선착순·1인 1권"
+    ],
+    "howTo": "1층 뮤지엄숍에서 수험표 제시",
+    "sourceUrl": "https://www.ggcf.kr/boards/press%20reports/articles/21736",
+    "sourceName": "경기문화재단 공식 보도자료와 첨부 PDF",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "공식 보도자료 PDF",
+        "url": "https://cms.ggcf.kr/attachment/85778/download"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "전시는 원래 무료입니다. 수험생 특별 혜택은 상품 할인과 노트 증정입니다. 월요일·법정공휴일 휴관.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "경기 용인",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "museum-modern",
+    "brand": "국립중앙박물관",
+    "title": "모던 아트의 탄생 특별전",
+    "category": "공연·전시",
+    "regions": [
+      "서울",
+      "수도권"
+    ],
+    "location": "서울 용산",
+    "summary": "수험생 관람료 14,000원",
+    "priceLabel": "14,000원",
+    "price": 14000,
+    "originalPrice": 18000,
+    "discountPercent": null,
+    "startDate": "2026-11-27",
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표"
+    ],
+    "conditions": [],
+    "howTo": "공식 전시 안내의 수험생 할인 권종 확인·회차 예매",
+    "sourceUrl": "https://www.museum.go.kr/MUSEUM/contents/M0202010000.do?exhiSpThemId=3763678&listType=list&menuId=current&schM=view",
+    "sourceName": "국립중앙박물관 특별전 공식 안내",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "전시 자체는 2027년 4월까지지만 수험생 할인은 2026년 12월 31일까지입니다. 12월 7일 휴관.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "서울 용산",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "sejong-christmas",
+    "brand": "세종문화회관",
+    "title": "크리스마스 캐럴",
+    "category": "공연·전시",
+    "regions": [
+      "서울",
+      "수도권"
+    ],
+    "location": "서울 종로",
+    "summary": "전 등급 35% 할인 · 1인 2매",
+    "priceLabel": "35% 할인",
+    "price": null,
+    "originalPrice": null,
+    "discountPercent": 35,
+    "startDate": null,
+    "endDate": "2026-12-27",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "수험생 포함 2매",
+    "documents": [
+      "수험표 또는 수시 합격증 등"
+    ],
+    "conditions": [
+      "현장 할인 권종 변경 불가",
+      "미증빙 시 정가 차액 지불",
+      "적용 공연일: 2026-12-02 ~ 2026-12-27; 공연별 사전예매 마감·잔여석 확인"
+    ],
+    "howTo": "사전 예매 때 수험생 할인 선택 후 티켓 수령 때 증빙 제시",
+    "sourceUrl": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?menuNo=200320&performIdx=36793",
+    "sourceName": "세종문화회관 공연·할인 안내",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "날짜는 공연일 기준입니다. 사전 예매 가능 여부와 잔여석을 확인하세요.",
+    "featured": true,
+    "tags": [
+      "전시·공연",
+      "서울 종로",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "sejong-family",
+    "brand": "세종문화회관",
+    "title": "송년 가족 음악회",
+    "category": "공연·전시",
+    "regions": [
+      "서울",
+      "수도권"
+    ],
+    "location": "서울 종로",
+    "summary": "전 등급 35% 할인 · 1인 2매",
+    "priceLabel": "35% 할인",
+    "price": null,
+    "originalPrice": null,
+    "discountPercent": 35,
+    "startDate": null,
+    "endDate": "2026-12-05",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "수험생 포함 2매",
+    "documents": [
+      "수험표 또는 수시 합격증 등"
+    ],
+    "conditions": [
+      "현장 할인 권종 변경 불가",
+      "미증빙 시 정가 차액 지불",
+      "적용 공연일: 2026-12-05; 공연별 사전예매 마감·잔여석 확인"
+    ],
+    "howTo": "사전 예매 때 수험생 할인 선택 후 티켓 수령 때 증빙 제시",
+    "sourceUrl": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?menuNo=200320&performIdx=36794",
+    "sourceName": "세종문화회관 공연·할인 안내",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "날짜는 공연일 기준입니다. 사전 예매 가능 여부와 잔여석을 확인하세요.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "서울 종로",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "sejong-gugak",
+    "brand": "세종문화회관",
+    "title": "송년 음악회",
+    "category": "공연·전시",
+    "regions": [
+      "서울",
+      "수도권"
+    ],
+    "location": "서울 종로",
+    "summary": "전 등급 35% 할인 · 1인 2매",
+    "priceLabel": "35% 할인",
+    "price": null,
+    "originalPrice": null,
+    "discountPercent": 35,
+    "startDate": null,
+    "endDate": "2026-12-10",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "수험생 포함 2매",
+    "documents": [
+      "수험표 또는 수시 합격증 등"
+    ],
+    "conditions": [
+      "현장 할인 권종 변경 불가",
+      "미증빙 시 정가 차액 지불",
+      "적용 공연일: 2026-12-10; 공연별 사전예매 마감·잔여석 확인"
+    ],
+    "howTo": "사전 예매 때 수험생 할인 선택 후 티켓 수령 때 증빙 제시",
+    "sourceUrl": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?menuNo=200320&performIdx=36795",
+    "sourceName": "세종문화회관 공연·할인 안내",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "날짜는 공연일 기준입니다. 사전 예매 가능 여부와 잔여석을 확인하세요.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "서울 종로",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "danny-home",
+    "brand": "수원SK아트리움",
+    "title": "대니 구 윈터콘서트 HOME",
+    "category": "공연·전시",
+    "regions": [
+      "경기",
+      "수도권"
+    ],
+    "location": "경기 수원",
+    "summary": "수험생 본인 30% 할인",
+    "priceLabel": "21,000원부터",
+    "price": 21000,
+    "originalPrice": 30000,
+    "discountPercent": 30,
+    "startDate": null,
+    "endDate": "2026-12-12",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표"
+    ],
+    "conditions": [
+      "증빙 미지참 시 할인 차액 지불",
+      "적용 공연일: 2026-12-12; 공연별 사전예매 마감·잔여석 확인"
+    ],
+    "howTo": "공식 예매에서 수험생 할인 선택·공연 당일 증빙",
+    "sourceUrl": "https://www.swcf.or.kr/?idx=3063&listUrl=118_month&p=29_view",
+    "sourceName": "수원문화재단 공식 공연 안내",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "12/12 토요일 17:00. A석 30,000원 기준 할인 후 21,000원이며 R·S석 가격은 다릅니다.",
+    "featured": true,
+    "tags": [
+      "전시·공연",
+      "경기 수원",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "incheon-opera",
+    "brand": "인천문화예술회관",
+    "title": "서푼짜리 오페라",
+    "category": "공연·전시",
+    "regions": [
+      "인천",
+      "수도권"
+    ],
+    "location": "인천 남동",
+    "summary": "수험생 50% · 10,000원",
+    "priceLabel": "10,000원",
+    "price": 10000,
+    "originalPrice": 20000,
+    "discountPercent": 50,
+    "startDate": null,
+    "endDate": "2026-12-06",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "수험표 또는 수시 합격증"
+    ],
+    "conditions": [
+      "적용 공연일: 2026-11-29 ~ 2026-12-06; 공연별 사전예매 마감·잔여석 확인"
+    ],
+    "howTo": "홈페이지·전화예매에서 수능 수험생 할인 선택 후 현장 증빙",
+    "sourceUrl": "https://www.incheon.go.kr/mayor_9/MA05010000/view?curPage=3&repSeq=DOM_0000000016019069",
+    "sourceName": "인천광역시 공식 보도자료",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "공연일 기준. 예매 마감과 잔여석 별도 확인.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "인천 남동",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "incheon-dynamic",
+    "brand": "인천문화예술회관",
+    "title": "진조크루 다이나믹 쇼",
+    "category": "공연·전시",
+    "regions": [
+      "인천",
+      "수도권"
+    ],
+    "location": "인천 남동",
+    "summary": "수험생 50% · 7,500원",
+    "priceLabel": "7,500원",
+    "price": 7500,
+    "originalPrice": 15000,
+    "discountPercent": 50,
+    "startDate": null,
+    "endDate": "2026-12-09",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "수험표 또는 수시 합격증"
+    ],
+    "conditions": [
+      "적용 공연일: 2026-12-09; 공연별 사전예매 마감·잔여석 확인"
+    ],
+    "howTo": "홈페이지·전화예매에서 수능 수험생 할인 선택 후 현장 증빙",
+    "sourceUrl": "https://www.incheon.go.kr/mayor_9/MA05010000/view?curPage=3&repSeq=DOM_0000000016019069",
+    "sourceName": "인천광역시 공식 보도자료",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "공연일 기준. 예매 마감과 잔여석 별도 확인.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "인천 남동",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "incheon-fakebook",
+    "brand": "인천문화예술회관",
+    "title": "뮤지컬 페이크북",
+    "category": "공연·전시",
+    "regions": [
+      "인천",
+      "수도권"
+    ],
+    "location": "인천 남동",
+    "summary": "수험생 50% · 7,500원",
+    "priceLabel": "7,500원",
+    "price": 7500,
+    "originalPrice": 15000,
+    "discountPercent": 50,
+    "startDate": null,
+    "endDate": "2026-12-12",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "수험표 또는 수시 합격증"
+    ],
+    "conditions": [
+      "적용 공연일: 2026-12-12; 공연별 사전예매 마감·잔여석 확인"
+    ],
+    "howTo": "홈페이지·전화예매에서 수능 수험생 할인 선택 후 현장 증빙",
+    "sourceUrl": "https://www.incheon.go.kr/mayor_9/MA05010000/view?curPage=3&repSeq=DOM_0000000016019069",
+    "sourceName": "인천광역시 공식 보도자료",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "공연일 기준. 예매 마감과 잔여석 별도 확인.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "인천 남동",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "waterpia",
+    "brand": "설악 워터피아",
+    "title": "수험생 특가 1+1",
+    "category": "여행",
+    "regions": [
+      "강원"
+    ],
+    "location": "강원 속초",
+    "summary": "본인 20,000원 구매 시 동반 1인 무료",
+    "priceLabel": "20,000원",
+    "price": 20000,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-11",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반 1명 무료",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "공식 안내의 수험생 할인 권종과 증빙 조건을 확인 후 이용",
+    "sourceUrl": "https://www.hanwharesort.co.kr/irsweb/resort3/event/event_view.do?et_seq=3434&schBpCd=&schTp=1",
+    "sourceName": "한화리조트 공식 행사 / 금액은 연합뉴스 보도 교차확인",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://www.yna.co.kr/view/AKR20261118150300030?input=1195m"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "행사 기간·1+1은 공식 안내, 20,000원은 연합뉴스 보도를 함께 확인했습니다. 세부 권종·운영일은 예매 페이지에서 확인.",
+    "featured": false,
+    "tags": [
+      "물놀이·스포츠",
+      "강원 속초",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "kb-volleyball",
+    "brand": "KB손해보험 스타즈",
+    "title": "수험생·고3 홈경기",
+    "category": "여행",
+    "regions": [
+      "경기",
+      "수도권"
+    ],
+    "location": "경기 의정부",
+    "summary": "본인·동반 1인 각 2,000원 특별가",
+    "priceLabel": "2,000원",
+    "price": 2000,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-29",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 또는 2026년 고등학교 3학년",
+    "companion": "동반 1명까지 동일 특별가",
+    "documents": [
+      "수험표·신분증·학생증 등 자격 증빙"
+    ],
+    "conditions": [
+      "온라인 예매 불가",
+      "2·3층 B·C구역 한정, A구역 제외",
+      "매진 시 이용 불가"
+    ],
+    "howTo": "대상 경기 당일 17~20시 현장 티켓부스에서 자격 확인",
+    "sourceUrl": "https://kbstarsvc.co.kr/m/news/clubnews_view.asp?num=9853&page=1",
+    "sourceName": "KB손해보험 스타즈 공식 공지·포스터",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "2,000원 특별가 공식 포스터",
+        "url": "https://kbstarsvc.co.kr/upfiles/content/004(812).jpg"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "대상일 11/19, 12/1·8·11·24·29. 12/3 기준 남은 대상일은 12/8·11·24·29. 핸드크림 선착순 1개. 2,000원은 공식 포스터 가격으로 확인.",
+    "featured": false,
+    "tags": [
+      "물놀이·스포츠",
+      "경기 의정부",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "busan-science",
+    "brand": "국립부산과학관",
+    "title": "상설전시관 무료·선물",
+    "category": "공연·전시",
+    "regions": [
+      "부산"
+    ],
+    "location": "부산 기장",
+    "summary": "본인 + 동반 1인 무료",
+    "priceLabel": "무료",
+    "price": 0,
+    "originalPrice": null,
+    "discountPercent": 100,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반 1인 무료",
+    "documents": [
+      "2027학년도 수험표"
+    ],
+    "conditions": [],
+    "howTo": "과학관 매표소에서 수험표 제시",
+    "sourceUrl": "https://www.sciport.or.kr/kor/CMS/Board/Board.do?board_seq=16598&mCode=MN044&mgr_seq=3&mode=view&page=1&searchID=title",
+    "sourceName": "국립부산과학관 공식 공지",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "포켓티슈 선착순 증정. 상설전시관 대상.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "부산 기장",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "yeosu-science",
+    "brand": "국립여수해양기상과학관",
+    "title": "수험표 인증 무료입장",
+    "category": "공연·전시",
+    "regions": [
+      "전남"
+    ],
+    "location": "전남 여수",
+    "summary": "본인 + 동반 1인 무료",
+    "priceLabel": "무료",
+    "price": 0,
+    "originalPrice": null,
+    "discountPercent": 100,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-20",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반 1인 무료",
+    "documents": [
+      "수험표 원본 또는 확인 가능한 사진"
+    ],
+    "conditions": [],
+    "howTo": "안내데스크에서 수험생 본인 확인 후 관람권 수령",
+    "sourceUrl": "https://smart.science.go.kr/board/view.action?boardId=BBS_0000002&dataSid=8224&menuCd=DOM_000000101004004000&startPage=1",
+    "sourceName": "국립중앙과학관 전국과학관길라잡이",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "전남 여수",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "gwacheon-science",
+    "brand": "국립과천과학관",
+    "title": "수험생 가족 무료입장",
+    "category": "공연·전시",
+    "regions": [
+      "경기",
+      "수도권"
+    ],
+    "location": "경기 과천",
+    "summary": "수험생·동반 가족 최대 3인 무료",
+    "priceLabel": "무료",
+    "price": 0,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-18",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반 가족 최대 3인",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "공식 안내의 수험생 할인 권종과 증빙 조건을 확인 후 이용",
+    "sourceUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=4b82dc66-53c3-4652-ab2d-34742b1c8f2c",
+    "sourceName": "한국관광공사 대한민국 구석구석",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "한국관광공사 정리 기준. 무료 대상 전시관과 가족 증빙은 기관 공지에서 확인.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "경기 과천",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "daegu-science",
+    "brand": "국립대구과학관",
+    "title": "수험생 무료 관람",
+    "category": "공연·전시",
+    "regions": [
+      "대구"
+    ],
+    "location": "대구 달성",
+    "summary": "본인 + 동반 1인 무료",
+    "priceLabel": "무료",
+    "price": 0,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반 1인",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "공식 안내의 수험생 할인 권종과 증빙 조건을 확인 후 이용",
+    "sourceUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=4b82dc66-53c3-4652-ab2d-34742b1c8f2c",
+    "sourceName": "한국관광공사 대한민국 구석구석",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "한국관광공사 안내 기준. 대상 전시관은 기관 공지에서 확인.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "대구 달성",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "cheorwon-cinema",
+    "brand": "철원 작은영화관",
+    "title": "천원의 행복",
+    "category": "영화",
+    "regions": [
+      "강원"
+    ],
+    "location": "강원 철원",
+    "summary": "영화 + 매점 A콤보 1,000원",
+    "priceLabel": "1,000원",
+    "price": 1000,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-14",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "철원 관내 2027학년도 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "종이 수험표",
+      "신분증 또는 학생증"
+    ],
+    "conditions": [
+      "1인 최대 2회",
+      "현장 발권 전용"
+    ],
+    "howTo": "뚜루·삼부연·달빛 작은영화관 현장 발권",
+    "sourceUrl": "https://pf.kakao.com/_EzxoUK/posts",
+    "sourceName": "철원군청 공식 카카오톡 채널 / 일정은 보도 교차확인",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://www.newsro.kr/articles/1930189"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "군청 공식 채널은 관내 수험생으로 한정합니다. 수험표에 확인 도장 날인.",
+    "featured": false,
+    "tags": [
+      "영화",
+      "강원 철원",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "spavis",
+    "brand": "아산스파비스",
+    "title": "수험생 온천 워터파크",
+    "category": "여행",
+    "regions": [
+      "충남"
+    ],
+    "location": "충남 아산",
+    "summary": "본인 10,000원 · 동반인 20,000원",
+    "priceLabel": "10,000원",
+    "price": 10000,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-12",
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "인원 제한 없이 각 20,000원",
+    "documents": [
+      "2027학년도 수능 수험표"
+    ],
+    "conditions": [],
+    "howTo": "입장 시 수험표 제시",
+    "sourceUrl": "https://www.kmib.co.kr/article/20261112500870",
+    "sourceName": "국민일보 2026-11-12 금호리조트 발표 보도",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "금호리조트 발표를 인용한 언론·한국관광공사 안내 기준. 운영일과 종일권 조건 확인.",
+    "featured": false,
+    "tags": [
+      "물놀이·스포츠",
+      "충남 아산",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "aqua-yeosu",
+    "brand": "아쿠아플라넷 여수",
+    "title": "수험생 동반 반값",
+    "category": "놀이공원",
+    "regions": [
+      "전남"
+    ],
+    "location": "전남 여수",
+    "summary": "본인 + 동반 1인 각 50% 할인",
+    "priceLabel": "50% 할인",
+    "price": null,
+    "originalPrice": null,
+    "discountPercent": 50,
+    "startDate": null,
+    "endDate": "2026-12-20",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반 1인 50%",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "공식 안내의 수험생 할인 권종과 증빙 조건을 확인 후 이용",
+    "sourceUrl": "https://www.yna.co.kr/view/AKR20261118150300030?input=1195m",
+    "sourceName": "연합뉴스 2026-11-19 호텔·리조트 혜택 보도",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "언론 발표에서 종료일을 확인했습니다. 시작일·세부 권종은 현재 공식 행사로 재확인.",
+    "featured": false,
+    "tags": [
+      "아쿠아리움",
+      "전남 여수",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "db-basketball",
+    "brand": "원주 DB 프로미",
+    "title": "12월 홈경기 무료 관람",
+    "category": "여행",
+    "regions": [
+      "강원"
+    ],
+    "location": "강원 원주",
+    "summary": "수험생 본인 무료 관람",
+    "priceLabel": "무료",
+    "price": 0,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "공식 안내의 수험생 할인 권종과 증빙 조건을 확인 후 이용",
+    "sourceUrl": "https://www.fnnews.com/news/202611201550260478",
+    "sourceName": "파이낸셜뉴스 2026-11-20 / DB구단 공지 목록 교차확인",
+    "sourceType": "news",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://promy.kbl.or.kr/"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "12월 홈 전 경기 보도 및 공식 홈페이지 공지 제목 확인. 대상 좌석·발권 방식·홈경기 일정을 구단에서 재확인.",
+    "featured": false,
+    "tags": [
+      "물놀이·스포츠",
+      "강원 원주",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "sweeney",
+    "brand": "뮤지컬 스위니토드",
+    "title": "수험생 R·S·A석 할인",
+    "category": "공연·전시",
+    "regions": [
+      "서울",
+      "수도권"
+    ],
+    "location": "서울",
+    "summary": "수험생 본인 R·S·A석 30%",
+    "priceLabel": "30% 할인",
+    "price": null,
+    "originalPrice": null,
+    "discountPercent": 30,
+    "startDate": null,
+    "endDate": "2027-01-17",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [
+      "VIP석 제외",
+      "수험생 본인 1매",
+      "적용 공연일: 2026-12-04 ~ 2027-01-17; 공연별 사전예매 마감·잔여석 확인"
+    ],
+    "howTo": "공식 안내의 수험생 할인 권종과 증빙 조건을 확인 후 이용",
+    "sourceUrl": "https://m.etoday.co.kr/news/view/2650481",
+    "sourceName": "이투데이 2027학년도 수험표 할인 정리",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "적용 공연일 기준. 실제 예매처의 수험생 권종과 공연장·증빙 상세를 확인하세요.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "서울",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "clayarch",
+    "brand": "클레이아크김해미술관",
+    "title": "큐빅하우스 전시 무료",
+    "category": "공연·전시",
+    "regions": [
+      "경남"
+    ],
+    "location": "경남 김해",
+    "summary": "본인 + 동반 1인 무료",
+    "priceLabel": "무료",
+    "price": 0,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반 1인",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "공식 안내의 수험생 할인 권종과 증빙 조건을 확인 후 이용",
+    "sourceUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=4b82dc66-53c3-4652-ab2d-34742b1c8f2c",
+    "sourceName": "한국관광공사 대한민국 구석구석",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "큐빅하우스 전시 대상.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "경남 김해",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "gimhae-youngwon",
+    "brand": "김해시립김영원미술관",
+    "title": "수험생 무료 관람",
+    "category": "공연·전시",
+    "regions": [
+      "경남"
+    ],
+    "location": "경남 김해",
+    "summary": "본인 + 동반 1인 무료",
+    "priceLabel": "무료",
+    "price": 0,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": null,
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반 1인",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "공식 안내의 수험생 할인 권종과 증빙 조건을 확인 후 이용",
+    "sourceUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=4b82dc66-53c3-4652-ab2d-34742b1c8f2c",
+    "sourceName": "한국관광공사 대한민국 구석구석",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://nwww.newsis.com/view/NISX20261111_0003864064"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "needs-check",
+    "notes": "관광공사와 보도자료에 행사 시작일이 다르게 안내되어 있습니다. 수험표 할인 적용 여부를 미술관에서 확인하세요.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "경남 김해",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "gimhae-hynn",
+    "brand": "김해서부문화센터",
+    "title": "HYNN 박혜원 콘서트",
+    "category": "공연·전시",
+    "regions": [
+      "경남"
+    ],
+    "location": "경남 김해",
+    "summary": "수험생 30% 할인",
+    "priceLabel": "30% 할인",
+    "price": null,
+    "originalPrice": null,
+    "discountPercent": 30,
+    "startDate": null,
+    "endDate": "2026-12-19",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [
+      "적용 공연일: 2026-12-19; 공연별 사전예매 마감·잔여석 확인"
+    ],
+    "howTo": "공식 안내의 수험생 할인 권종과 증빙 조건을 확인 후 이용",
+    "sourceUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=4b82dc66-53c3-4652-ab2d-34742b1c8f2c",
+    "sourceName": "한국관광공사 대한민국 구석구석",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "공연 예매 마감 전, 잔여석 한정.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "경남 김해",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "gimhae-harmony",
+    "brand": "김해서부문화센터",
+    "title": "THE HARMONY",
+    "category": "공연·전시",
+    "regions": [
+      "경남"
+    ],
+    "location": "경남 김해",
+    "summary": "수험생 40% 할인",
+    "priceLabel": "40% 할인",
+    "price": null,
+    "originalPrice": null,
+    "discountPercent": 40,
+    "startDate": null,
+    "endDate": "2026-12-11",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [
+      "적용 공연일: 2026-12-11; 공연별 사전예매 마감·잔여석 확인"
+    ],
+    "howTo": "공식 안내의 수험생 할인 권종과 증빙 조건을 확인 후 이용",
+    "sourceUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=4b82dc66-53c3-4652-ab2d-34742b1c8f2c",
+    "sourceName": "한국관광공사 대한민국 구석구석",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "공연 예매 마감 전, 잔여석 한정.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "경남 김해",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "gansong",
+    "brand": "대구간송미술관",
+    "title": "겸재 정선 특별전",
+    "category": "공연·전시",
+    "regions": [
+      "대구"
+    ],
+    "location": "대구 수성",
+    "summary": "본인 + 동반 1인 30% 할인",
+    "priceLabel": "30% 할인",
+    "price": null,
+    "originalPrice": null,
+    "discountPercent": 30,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-27",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반 1인 30%",
+    "documents": [
+      "수험표 또는 수시 합격증 등"
+    ],
+    "conditions": [],
+    "howTo": "공식 안내의 수험생 할인 권종과 증빙 조건을 확인 후 이용",
+    "sourceUrl": "https://www4.ajunews.com/view/20261119095157279",
+    "sourceName": "아주경제 2026-11-19 미술관 발표 보도",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "2026년 보도 기준. 검색에 나오는 2025년 삼청도도 행사는 별개입니다.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "대구 수성",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "high1",
+    "brand": "하이원리조트",
+    "title": "워터월드·스키 리프트 특가",
+    "category": "여행",
+    "regions": [
+      "강원"
+    ],
+    "location": "강원 정선",
+    "summary": "워터월드 입장 또는 리프트 4시간권 각 10,000원",
+    "priceLabel": "각 10,000원",
+    "price": 10000,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-31",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "수험표",
+      "신분증",
+      "하이원 모바일앱 회원가입"
+    ],
+    "conditions": [],
+    "howTo": "공식 안내의 수험생 할인 권종과 증빙 조건을 확인 후 이용",
+    "sourceUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=4b82dc66-53c3-4652-ab2d-34742b1c8f2c",
+    "sourceName": "한국관광공사 대한민국 구석구석",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "각 시설 개장·운영일과 스키 장비 대여료 별도 여부 확인. 2개 시설 묶음 가격이 아닙니다.",
+    "featured": false,
+    "tags": [
+      "물놀이·스포츠",
+      "강원 정선",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "cgv",
+    "brand": "CGV",
+    "title": "수능특가 7천원 관람",
+    "category": "영화",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국",
+    "summary": "일반 2D 7,000원 · 콤보 50%",
+    "priceLabel": "7,000원",
+    "price": 7000,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-30",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "온라인 쿠폰 만13~18세 회원 / 현장 수험표·학생증 제시 대상",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "현장 수험표 또는 학생증 / 온라인 대상 연령 회원"
+    ],
+    "conditions": [],
+    "howTo": "행사 종료",
+    "sourceUrl": "https://cgv.co.kr/evt/new/2611_YouthPromo?evntNo=202610301653&expnYn=N",
+    "sourceName": "CGV 공식 수능특가 행사",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "11월 행사로 종료되었습니다.",
+    "featured": false,
+    "tags": [
+      "영화",
+      "전국",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "lottecinema",
+    "brand": "롯데시네마",
+    "title": "수고했수능",
+    "category": "영화",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국",
+    "summary": "청소년 7,000원 관람 쿠폰",
+    "priceLabel": "7,000원",
+    "price": 7000,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": null,
+    "endDate": "2026-11-30",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "청소년·수험생 행사 대상",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "행사 종료",
+    "sourceUrl": "https://www.eyesmag.com/posts/165673/suneung-exam-movie-theater-deals-s5a7",
+    "sourceName": "아이즈매거진 극장 3사 행사 보도",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "12월 3일 기준 종료. 일부 공공 관광 요약의9,900원과 다르게 극장 행사 보도는7,000원으로 안내. 실제 쿠폰 원문 우선.",
+    "featured": false,
+    "tags": [
+      "영화",
+      "전국",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "megabox",
+    "brand": "메가박스",
+    "title": "수능 끝, 봉인해제",
+    "category": "영화",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국",
+    "summary": "영화 7,000원 · 쿠폰 이용 시 콤보 3,000원 할인",
+    "priceLabel": "7,000원",
+    "price": 7000,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-17",
+    "endDate": "2026-12-02",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "청소년·2027학년도 수험생",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "행사 종료",
+    "sourceUrl": "https://www.ggilbo.com/news/articleView.html?idxno=1193820",
+    "sourceName": "금강일보 2026-11-20 메가박스 발표 보도",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "성인 수험생은 현장 수험표 인증 방식. 12월 3일 기준 종료.",
+    "featured": false,
+    "tags": [
+      "영화",
+      "전국",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "lotte-aquarium",
+    "brand": "롯데월드 아쿠아리움",
+    "title": "수험생 특별 입장권",
+    "category": "놀이공원",
+    "regions": [
+      "서울",
+      "수도권"
+    ],
+    "location": "서울 송파",
+    "summary": "수험생 입장권 18,500원",
+    "priceLabel": "18,500원",
+    "price": 18500,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-30",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "행사 종료",
+    "sourceUrl": "https://lotteworldrecruit.tistory.com/entry/수능-끝-롯데월드-할인-시작-예비-27학번은-‘2만-7천원’-롯데월드-수험생-대상-특별-할인-이벤트-4개-사업장서-진행",
+    "sourceName": "롯데월드 공식 채용 블로그 보도자료",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "아쿠아리움",
+      "서울 송파",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "seoulsky",
+    "brand": "서울스카이",
+    "title": "수험생 전망대 입장",
+    "category": "놀이공원",
+    "regions": [
+      "서울",
+      "수도권"
+    ],
+    "location": "서울 송파",
+    "summary": "수험생 입장권 16,500원",
+    "priceLabel": "16,500원",
+    "price": 16500,
+    "originalPrice": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-30",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "행사 종료",
+    "sourceUrl": "https://lotteworldrecruit.tistory.com/entry/수능-끝-롯데월드-할인-시작-예비-27학번은-‘2만-7천원’-롯데월드-수험생-대상-특별-할인-이벤트-4개-사업장서-진행",
+    "sourceName": "롯데월드 공식 채용 블로그 보도자료",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "테마파크",
+      "서울 송파",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "oworld",
+    "brand": "대전오월드",
+    "title": "수험생 자유이용권",
+    "category": "놀이공원",
+    "regions": [
+      "대전"
+    ],
+    "location": "대전 중구",
+    "summary": "청소년 자유이용권 14,000원",
+    "priceLabel": "14,000원",
+    "price": 14000,
+    "originalPrice": 28000,
+    "discountPercent": 50,
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-30",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "행사 종료",
+    "sourceUrl": "https://www.yna.co.kr/amp/view/AKR20261110156600063",
+    "sourceName": "연합뉴스 2026-11-10 대전오월드 발표 보도",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "별도의 졸업예정20인 이상 단체12,000원 행사는12/31까지이나 개인 수험표 행사는 종료.",
+    "featured": false,
+    "tags": [
+      "테마파크",
+      "대전 중구",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "quattro",
+    "brand": "경기아트센터",
+    "title": "뮤지컬 갈라 Quattro",
+    "category": "공연·전시",
+    "regions": [
+      "경기",
+      "수도권"
+    ],
+    "location": "경기 수원",
+    "summary": "수험생 본인 50%",
+    "priceLabel": "50% 할인",
+    "price": null,
+    "originalPrice": null,
+    "discountPercent": 50,
+    "startDate": null,
+    "endDate": "2026-12-02",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "별도 동반인 할인 안내 없음",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [
+      "적용 공연일: 2026-12-02; 공연별 사전예매 마감·잔여석 확인"
+    ],
+    "howTo": "공연 종료",
+    "sourceUrl": "https://nol.yanolja.com/ticket/products/26016786",
+    "sourceName": "NOL 공식 공연 예매 상세",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "공연은12/2 19:30이므로12/3 기준 종료입니다.",
+    "featured": false,
+    "tags": [
+      "전시·공연",
+      "경기 수원",
+      "2027학년도"
+    ]
+  },
+  {
+    "id": "aqua-gwanggyo",
+    "brand": "아쿠아플라넷 광교",
+    "title": "수험생 입장 할인",
+    "category": "놀이공원",
+    "regions": [
+      "경기",
+      "수도권"
+    ],
+    "location": "경기 수원",
+    "summary": "본인 최대50% · 동반3인30%",
+    "priceLabel": "최대 50%",
+    "price": null,
+    "originalPrice": null,
+    "discountPercent": 50,
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-30",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반3명 각30%",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "행사 종료",
+    "sourceUrl": "https://www.yna.co.kr/view/AKR20261118150300030?input=1195m",
+    "sourceName": "연합뉴스 2026-11-19 호텔·리조트 혜택 보도",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "11월 행사 기준.12월 연장 공지는 확인하지 못했습니다.",
+    "featured": false,
+    "tags": [
+      "아쿠아리움",
+      "경기 수원",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "aqua-ilsan",
+    "brand": "아쿠아플라넷 일산",
+    "title": "수험생 입장 할인",
+    "category": "놀이공원",
+    "regions": [
+      "경기",
+      "수도권"
+    ],
+    "location": "경기 고양",
+    "summary": "본인40% · 동반3인30%",
+    "priceLabel": "40% 할인",
+    "price": null,
+    "originalPrice": null,
+    "discountPercent": 40,
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-30",
+    "bookingUntil": null,
+    "travelUntil": null,
+    "eligibility": "2027학년도 수능 수험생 본인",
+    "companion": "동반3명 각30%",
+    "documents": [
+      "2027학년도 수능 수험표",
+      "신분증"
+    ],
+    "conditions": [],
+    "howTo": "행사 종료",
+    "sourceUrl": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=4b82dc66-53c3-4652-ab2d-34742b1c8f2c",
+    "sourceName": "한국관광공사 대한민국 구석구석",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "아쿠아리움",
+      "경기 고양",
+      "2027학년도",
+      "동반 혜택"
+    ]
+  },
+  {
+    "id": "outback-coco",
+    "brand": "아웃백",
+    "title": "아웃백 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "7만원 이상 주문 시 코코넛 슈림프 7조각 무료",
+    "priceLabel": "코코넛 슈림프 무료",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-18",
+    "endDate": "2026-12-11",
+    "eligibility": "2027학년도 수능 수험표 제시",
+    "companion": "테이블당 혜택",
+    "documents": [
+      "2027학년도 수능 수험표 제시"
+    ],
+    "conditions": [
+      "테이블당 1회",
+      "포장 가능",
+      "제휴 할인 중복 가능, 다른 쿠폰·행사 중복 불가"
+    ],
+    "howTo": "테이블당 1회",
+    "sourceUrl": "https://www.outback.co.kr/event/eventView.do?evntIdx=20142",
+    "sourceName": "아웃백 공식 이벤트 / 뉴시스",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://www.newsis.com/view/NISX20261119_0003875590"
+      },
+      {
+        "label": "추가 확인 출처",
+        "url": "https://myteatime.kr/life/?bmode=view&idx=175725318"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "공식 목록에서 행사·기간 확인; 상세 금액은 보도 및 공식 공지 인용 자료 교차확인",
+    "featured": true,
+    "tags": []
+  },
+  {
+    "id": "madforgarlic",
+    "brand": "매드포갈릭",
+    "title": "매드포갈릭 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "전 메뉴 30% 할인, 최대 3만원",
+    "priceLabel": "30% · 최대 3만원",
+    "price": null,
+    "discountPercent": 30,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-06",
+    "eligibility": "매장에서 실물 수험표 제시",
+    "companion": "동반인 할인 범위 매장 확인",
+    "documents": [
+      "매장에서 실물 수험표 제시"
+    ],
+    "conditions": [
+      "적용 범위·중복 할인은 방문 매장에 확인",
+      "별도 SNS 추첨 쿠폰 사용기간은 12/1~12/13으로 일반 할인과 다름"
+    ],
+    "howTo": "적용 범위·중복 할인은 방문 매장에 확인",
+    "sourceUrl": "https://www.madforgarlic.com/event/ingview?eventSeq=21085",
+    "sourceName": "매드포갈릭 공식 이벤트",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://www.slist.kr/news/articleView.html?idxno=783009"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": true,
+    "tags": []
+  },
+  {
+    "id": "cocoichibanya",
+    "brand": "코코이찌방야",
+    "title": "코코이찌방야 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "서울",
+      "경기",
+      "인천"
+    ],
+    "location": "서울 · 경기 · 인천",
+    "summary": "메인 메뉴 1개 50% 할인",
+    "priceLabel": "메인 50%",
+    "price": null,
+    "discountPercent": 50,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-06",
+    "eligibility": "수험표와 카카오톡 채널 쿠폰 제시",
+    "companion": "본인 대상",
+    "documents": [
+      "수험표와 카카오톡 채널 쿠폰 제시"
+    ],
+    "conditions": [
+      "참여 매장 한정",
+      "1인 1매",
+      "기본카레·기본오무 제외 안내 확인 필요",
+      "배달 불가, 포장 가능 안내"
+    ],
+    "howTo": "참여 매장 한정",
+    "sourceUrl": "https://www.instagram.com/p/Df1MeMcpoUQ/",
+    "sourceName": "공식 SNS 링크 / 수험표 할인 지도",
+    "sourceType": "reference",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://www.diningcode.com/profile.php?rid=jlsCkAXwxPXN"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "needs-check",
+    "notes": "공식 SNS 원문 접근 불가; 채널 쿠폰에서 기간·참여점 재확인 필요",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "youngdabang",
+    "brand": "청년다방",
+    "title": "청년다방 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "매장 식사 시 통큰음료 1개, 수험생 포함 3인 이상 꿔바로우 추가",
+    "priceLabel": "음료 + 조건부 꿔바로우",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-13",
+    "eligibility": "수험표 지참 후 매장 식사",
+    "companion": "수험생 포함 3인 이상 추가 메뉴",
+    "documents": [
+      "수험표 지참 후 매장 식사"
+    ],
+    "conditions": [
+      "각 행사 선착순 40명 보도",
+      "음료와 꿔바로우 중복 가능",
+      "참여 지점·잔여 수량 확인"
+    ],
+    "howTo": "각 행사 선착순 40명 보도",
+    "sourceUrl": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5082131",
+    "sourceName": "신아일보 브랜드 발표 보도",
+    "sourceType": "news",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://adevent-kang.tistory.com/16910970"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "브랜드 발표를 전한 기자의 기사·게재본으로 확인",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "juno-hair",
+    "brand": "준오헤어",
+    "title": "준오헤어 수험생 혜택",
+    "category": "생활·교육",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "수험생 헤어 시술 50%, 동반 고객 30% 할인",
+    "priceLabel": "본인 50% · 동반 30%",
+    "price": null,
+    "discountPercent": 50,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-31",
+    "eligibility": "수험생 증빙 지참",
+    "companion": "동반 고객 30%, 인원 한도 매장 확인",
+    "documents": [
+      "수험생 증빙 지참"
+    ],
+    "conditions": [
+      "동반 고객은 같은 날 같은 매장 방문",
+      "멤버십·회원권·다른 이벤트 중복 불가",
+      "20만원 이상 결제 굿즈는 선착순"
+    ],
+    "howTo": "동반 고객은 같은 날 같은 매장 방문",
+    "sourceUrl": "https://www.junohair.com/junohair/communication/news_view?idx=51",
+    "sourceName": "준오헤어 NEWS / 매일경제",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://www.mk.co.kr/news/pick/12208283"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "oliveyoung-hiteen",
+    "brand": "올리브영",
+    "title": "올리브영 수험생 혜택",
+    "category": "쇼핑·통신",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "올해 첫 구매 5,000원 할인 + 선착순 포인트 2,000원",
+    "priceLabel": "5,000원 + 2,000P",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-31",
+    "eligibility": "만 14~19세 올리브 Hi-TEEN 멤버스, 올해 첫 구매",
+    "companion": "본인 대상",
+    "documents": [],
+    "conditions": [
+      "5,000원 초과 구매 시 5,000원 쿠폰",
+      "포인트는 쿠폰 이용자 선착순 1만명",
+      "포인트 지급 예정 2027-01-12",
+      "수험표 인증 없이 연령·회원 조건으로 참여"
+    ],
+    "howTo": "5,000원 초과 구매 시 5,000원 쿠폰",
+    "sourceUrl": "https://corp.oliveyoung.com/ko/newsroom/editorial/365",
+    "sourceName": "CJ올리브영 공식 뉴스룸",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": true,
+    "tags": [
+      "수험표 불필요",
+      "첫 구매",
+      "선착순",
+      "수험표 불필요"
+    ]
+  },
+  {
+    "id": "oliveyoung-invite",
+    "brand": "올리브영 친구초대",
+    "title": "올리브영 친구초대 수험생 혜택",
+    "category": "쇼핑·통신",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "초대한 친구 첫 구매 시 양쪽 1,000포인트 + 경품 응모",
+    "priceLabel": "양쪽 1,000P + 추첨",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-31",
+    "eligibility": "만 14~19세 Hi-TEEN 멤버스",
+    "companion": "초대한 회원·친구 모두 포인트",
+    "documents": [],
+    "conditions": [
+      "친구 초대 후 첫 구매 완료 조건",
+      "경품은 추첨으로 맥북·아이패드·외식권·음료 등",
+      "초대 링크와 상세 적립 조건은 앱 확인"
+    ],
+    "howTo": "친구 초대 후 첫 구매 완료 조건",
+    "sourceUrl": "https://corp.oliveyoung.com/ko/newsroom/editorial/365",
+    "sourceName": "CJ올리브영 공식 뉴스룸",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "추첨",
+      "첫 구매",
+      "수험표 불필요"
+    ]
+  },
+  {
+    "id": "samsung-galaxy",
+    "brand": "삼성 갤럭시",
+    "title": "삼성 갤럭시 수험생 혜택",
+    "category": "쇼핑·통신",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "대상 갤럭시 신규 구매·개통 시 버즈4 시리즈 30% 쿠폰",
+    "priceLabel": "버즈4 쿠폰 30%",
+    "price": null,
+    "discountPercent": 30,
+    "startDate": "2026-11-01",
+    "endDate": "2026-12-31",
+    "eligibility": "2006-01-01~2008-12-31 출생, 대상 단말 신규 구매·개통",
+    "companion": "본인 대상",
+    "documents": [],
+    "conditions": [
+      "대상: Z Fold8 Ultra/Fold8/Flip8, S26 시리즈·FE, S25 Edge",
+      "구매 단말의 삼성닷컴 앱에서 신청",
+      "최초 통화 3일 이후부터 신청",
+      "신청 마감 2027-01-31",
+      "쿠폰은 갤럭시 이벤트몰 및 삼성닷컴 기준가 기준"
+    ],
+    "howTo": "대상: Z Fold8 Ultra/Fold8/Flip8, S26 시리즈·FE, S25 Edge",
+    "sourceUrl": "https://www.samsung.com/sec/event/galaxy-suneung-2026/promotion/app/suneung/",
+    "sourceName": "삼성닷컴 공식 이벤트",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "혜택 신청은 2027-01-31까지",
+    "featured": false,
+    "tags": [
+      "단말 구매 필요",
+      "연령 조건",
+      "수험표 불필요"
+    ]
+  },
+  {
+    "id": "skt-ai",
+    "brand": "SKT AI 체험",
+    "title": "SKT AI 체험 수험생 혜택",
+    "category": "쇼핑·통신",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "T 우주 Google AI Plus(400GB) 2개월 쿠폰",
+    "priceLabel": "AI 2개월 쿠폰",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-18",
+    "eligibility": "SKT 이용 수험생 인증",
+    "companion": "본인 대상",
+    "documents": [
+      "SKT 이용 수험생 인증"
+    ],
+    "conditions": [
+      "선착순 5,000명, 소진 시 종료",
+      "2006~2008년생 자동 인증 안내",
+      "쿠폰 적용 후 구독·자동결제 조건 확인"
+    ],
+    "howTo": "선착순 5,000명, 소진 시 종료",
+    "sourceUrl": "https://shop.tworld.co.kr/magazine/event/suneung-student-benefits.html",
+    "sourceName": "T다이렉트샵 공식 안내",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://www.skt-100day.com/"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "선착순",
+      "통신사 조건"
+    ]
+  },
+  {
+    "id": "skt-exhibition",
+    "brand": "SKT 그라운드시소",
+    "title": "SKT 그라운드시소 수험생 혜택",
+    "category": "공연·전시",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "대상 전시 30% 할인 쿠폰",
+    "priceLabel": "전시 30%",
+    "price": null,
+    "discountPercent": 30,
+    "startDate": "2026-11-19",
+    "endDate": "2027-01-31",
+    "eligibility": "SKT 이용 수험생 인증",
+    "companion": "본인 대상",
+    "documents": [
+      "SKT 이용 수험생 인증"
+    ],
+    "conditions": [
+      "수능응원백서에서 전시 선택",
+      "NOL 티켓 동일 명의 계정에서 쿠폰 발급·예매",
+      "대상 전시별 관람기간 확인"
+    ],
+    "howTo": "수능응원백서에서 전시 선택",
+    "sourceUrl": "https://www.skt-100day.com/",
+    "sourceName": "SKT 수능응원백서",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://news.sktelecom.com/233220"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "통신사 조건"
+    ]
+  },
+  {
+    "id": "skt-cinema",
+    "brand": "SKT 롯데시네마",
+    "title": "SKT 롯데시네마 수험생 혜택",
+    "category": "영화",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "영화관람권 2장",
+    "priceLabel": "영화관람권 2장",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-18",
+    "eligibility": "행사 중 T월드·T다이렉트샵 신규 개통 또는 기기변경 수험생",
+    "companion": "관람권 1인 2장",
+    "documents": [
+      "행사 중 T월드·T다이렉트샵 신규 개통 또는 기기변경 수험생"
+    ],
+    "conditions": [
+      "선착순 5,000명",
+      "캠페인에서 쿠폰을 받아 롯데시네마 앱에 등록",
+      "관람권별 사용기한·제외관 확인"
+    ],
+    "howTo": "선착순 5,000명",
+    "sourceUrl": "https://shop.tworld.co.kr/magazine/event/suneung-student-benefits.html",
+    "sourceName": "T다이렉트샵 공식 안내",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "선착순",
+      "개통 필요"
+    ]
+  },
+  {
+    "id": "skt-roaming",
+    "brand": "SKT baro 로밍",
+    "title": "SKT baro 로밍 수험생 혜택",
+    "category": "여행",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "baro 요금제 5,000원 할인권",
+    "priceLabel": "로밍 5,000원",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-18",
+    "eligibility": "행사 중 신규 개통 또는 기기변경 수험생",
+    "companion": "본인 대상",
+    "documents": [
+      "행사 중 신규 개통 또는 기기변경 수험생"
+    ],
+    "conditions": [
+      "캠페인에서 할인권 발급",
+      "baro 로밍 상품 이용 시 청구 할인",
+      "로밍 요금제 비용 별도"
+    ],
+    "howTo": "캠페인에서 할인권 발급",
+    "sourceUrl": "https://shop.tworld.co.kr/magazine/event/suneung-student-benefits.html",
+    "sourceName": "T다이렉트샵 공식 안내",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "개통 필요"
+    ]
+  },
+  {
+    "id": "skt-gayo",
+    "brand": "SKT SBS 가요대전",
+    "title": "SKT SBS 가요대전 수험생 혜택",
+    "category": "공연·전시",
+    "regions": [
+      "경기"
+    ],
+    "location": "경기",
+    "summary": "2026 SBS 가요대전 방청권 응모",
+    "priceLabel": "방청권 추첨",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-18",
+    "eligibility": "SKT 고객, 수험생 인증 시 추가 응모",
+    "companion": "당첨자 1인 1매",
+    "documents": [
+      "SKT 고객, 수험생 인증 시 추가 응모"
+    ],
+    "conditions": [
+      "추첨 140명과 공유왕 10명, 각 1매",
+      "공연 2026-12-24~12-25 킨텍스",
+      "수험표·친구 추천·개통 미션으로 최대 4회 응모"
+    ],
+    "howTo": "추첨 140명과 공유왕 10명, 각 1매",
+    "sourceUrl": "https://news.sktelecom.com/233220",
+    "sourceName": "SK텔레콤 뉴스룸",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "실제 이용 2026-12-24~2026-12-25",
+    "featured": false,
+    "tags": [
+      "추첨",
+      "통신사 조건"
+    ]
+  },
+  {
+    "id": "kt-ai",
+    "brand": "KT Y수능 페스타",
+    "title": "KT Y수능 페스타 수험생 혜택",
+    "category": "쇼핑·통신",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "Google AI Plus(400GB) 1개월 체험",
+    "priceLabel": "AI 1개월 체험",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-31",
+    "eligibility": "2006~2008년생 KT 고객",
+    "companion": "본인 대상",
+    "documents": [],
+    "conditions": [
+      "KT닷컴 Y수능 페스타 페이지에서 신청",
+      "체험 이후 결제·기존 구독 제외 조건 확인"
+    ],
+    "howTo": "KT닷컴 Y수능 페스타 페이지에서 신청",
+    "sourceUrl": "https://inews24.com/view/zp/2028004",
+    "sourceName": "아이뉴스24 KT 발표 보도",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "통신사 조건",
+      "연령 조건",
+      "수험표 불필요"
+    ]
+  },
+  {
+    "id": "uplus-bucket",
+    "brand": "LG U+ 버킷리스트",
+    "title": "LG U+ 버킷리스트 수험생 혜택",
+    "category": "쇼핑·통신",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "AI 버킷리스트 챌린지 참여 경품",
+    "priceLabel": "참여 경품",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-31",
+    "eligibility": "2006~2008년생 U+ 고객, 대상 갤럭시 폴더블8·S26 시리즈",
+    "companion": "본인 대상",
+    "documents": [],
+    "conditions": [
+      "자급제 단말 제외",
+      "Gemini로 버킷리스트 제작 후 필수 해시태그와 SNS 게시·응모",
+      "당첨자 발표 2027-01-15",
+      "경품 종류와 100% 증정 조건은 공식 페이지 확인"
+    ],
+    "howTo": "자급제 단말 제외",
+    "sourceUrl": "https://lguplus.com/benefit-event/ongoing/82613",
+    "sourceName": "LG U+ 공식 이벤트",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "단말 조건",
+      "참여형",
+      "수험표 불필요"
+    ]
+  },
+  {
+    "id": "jejuair-student",
+    "brand": "제주항공",
+    "title": "제주항공 수험생 혜택",
+    "category": "여행",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "국내선 FLEX 운임 20%, 본인과 동반 1인",
+    "priceLabel": "국내선 FLEX 20%",
+    "price": null,
+    "discountPercent": 20,
+    "startDate": "2026-11-16",
+    "endDate": "2026-12-16",
+    "bookingUntil": "2026-12-16",
+    "travelUntil": "2027-02-25",
+    "eligibility": "2027학년도 수험생, 본인 명의 회원 예약",
+    "companion": "동일 예약번호 성인 1인",
+    "documents": [
+      "2027학년도 수험생, 본인 명의 회원 예약"
+    ],
+    "conditions": [
+      "제주항공 홈페이지·앱에서 개인 신분 할인 선택",
+      "공항에서 수험표·대입 지원서·접수증 중 원본 1개",
+      "동반 성인은 같은 예약번호",
+      "성수기 제외, 특가 운임과 최종 결제액 비교"
+    ],
+    "howTo": "제주항공 홈페이지·앱에서 개인 신분 할인 선택",
+    "sourceUrl": "https://www.jejuair.net/ko/about/newsDetail.do?billboardNo=0000000888",
+    "sourceName": "제주항공 공식 보도자료",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "공식 보도자료 검색 본문 확인; 상세 페이지는 동적 본문 누락",
+    "featured": true,
+    "tags": []
+  },
+  {
+    "id": "trinity-student",
+    "brand": "트리니티항공",
+    "title": "트리니티항공 수험생 혜택",
+    "category": "여행",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "국내선 일반 25%, 국제선 해당 운임 최대 20%",
+    "priceLabel": "국내 25% · 국제 최대 20%",
+    "price": null,
+    "discountPercent": 25,
+    "startDate": "2026-11-12",
+    "endDate": "2027-01-31",
+    "bookingUntil": "2027-01-31",
+    "travelUntil": "2027-02-21",
+    "eligibility": "한국 국적 2027학년도 국내 대학 지원 수험생",
+    "companion": "본인+1인, 같은 예약·동시 수속",
+    "documents": [
+      "한국 국적 2027학년도 국내 대학 지원 수험생"
+    ],
+    "conditions": [
+      "공식 웹·앱 신분 할인 선택, 다른 프로모션 코드 삭제",
+      "원본 수험표·접수증·대입 지원서 택1 공항 확인",
+      "국제선 한국 출발 예약 한정, 세금·유류할증료 제외",
+      "국내선·일본 12/24~28,12/31~1/4,2/5~10 제외; 다른 권역도 별도 제외일"
+    ],
+    "howTo": "공식 웹·앱 신분 할인 선택, 다른 프로모션 코드 삭제",
+    "sourceUrl": "https://www.trinityairways.com/app/promotion/event/retrieve/p2O0vlJ77PySOOxsebWTkw==/being/y",
+    "sourceName": "트리니티항공 공식 프로모션",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "탑승 시작 2026-11-20",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "eastar-student",
+    "brand": "이스타항공",
+    "title": "이스타항공 수험생 혜택",
+    "category": "여행",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "국내선 일반 운임 25%, 국제선 할인 운임 최대 10%",
+    "priceLabel": "국내 25% · 국제 최대 10%",
+    "price": null,
+    "discountPercent": 25,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-31",
+    "bookingUntil": "2026-12-31",
+    "travelUntil": "2027-03-27",
+    "eligibility": "2027학년도 수험생",
+    "companion": "본인+동반 1인",
+    "documents": [
+      "2027학년도 수험생"
+    ],
+    "conditions": [
+      "공식 홈페이지에서 수험생 본인·동반 1인 신분 할인 선택",
+      "탑승 당일 수험표 등 증빙 제시",
+      "세부 제외일·운임 조건은 예매 화면 확인"
+    ],
+    "howTo": "공식 홈페이지에서 수험생 본인·동반 1인 신분 할인 선택",
+    "sourceUrl": "https://www.eastarjet.com/newstar/PGWTA00002?eventNo=2697&gubun=I&searchIndex=1",
+    "sourceName": "이스타항공 공식 이벤트 / 연합뉴스",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://www.yna.co.kr/view/AKR20261116037500003"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "탑승 시작 2026-11-19",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "jinair-coupon",
+    "brand": "진에어",
+    "title": "진에어 수험생 혜택",
+    "category": "여행",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "국내선 1만원·국제선 3만원 할인 쿠폰, 수하물팩 1천원",
+    "priceLabel": "국내 1만원 · 국제 3만원",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-24",
+    "endDate": "2026-12-31",
+    "bookingUntil": "2026-12-31",
+    "travelUntil": "2027-02-28",
+    "eligibility": "2006~2008년생 신규 가입 회원",
+    "companion": "본인 대상",
+    "documents": [],
+    "conditions": [
+      "국내선 2만원 이상, 국제선 30만원 이상 결제",
+      "수하물팩: 사전좌석+위탁 5kg 추가",
+      "수험표 제출 불필요",
+      "쿠폰별 유효일·제외 조건은 회원 쿠폰함 확인"
+    ],
+    "howTo": "국내선 2만원 이상, 국제선 30만원 이상 결제",
+    "sourceUrl": "https://www.jemin.com/news/articleView.html?idxno=848329",
+    "sourceName": "제민일보 진에어 발표 보도",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "신규 회원",
+      "연령 조건",
+      "수험표 불필요"
+    ]
+  },
+  {
+    "id": "forest-stay",
+    "brand": "국립 산림복지시설",
+    "title": "국립 산림복지시설 수험생 혜택",
+    "category": "여행",
+    "regions": [
+      "강원",
+      "경북",
+      "전북",
+      "전남",
+      "대전",
+      "경남"
+    ],
+    "location": "강원 · 경북 · 전북 · 전남 · 대전 · 경남",
+    "summary": "산림치유원·숲체원 숙박 주중 30%, 주말 10% 할인",
+    "priceLabel": "주중 30% · 주말 10%",
+    "price": null,
+    "discountPercent": 30,
+    "startDate": "2026-11-20",
+    "endDate": "2027-02-28",
+    "eligibility": "2027학년도 수능 응시자",
+    "companion": "객실 단위 적용 범위 예약처 확인",
+    "documents": [
+      "2027학년도 수능 응시자"
+    ],
+    "conditions": [
+      "숲e랑에서 사전 예약 후 이용 당일 수험표 제시",
+      "영주·진안고원 산림치유원 및 횡성·칠곡·장성·청도·대전·춘천·나주·김해 숲체원",
+      "매월 15일 09시 다음 달 예약 시작 안내"
+    ],
+    "howTo": "숲e랑에서 사전 예약 후 이용 당일 수험표 제시",
+    "sourceUrl": "https://www.kukinews.com/article/view/kuk202610080201",
+    "sourceName": "쿠키뉴스 산림복지진흥원 발표 보도",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "seoul-youthhostel",
+    "brand": "서울유스호스텔",
+    "title": "서울유스호스텔 수험생 혜택",
+    "category": "여행",
+    "regions": [
+      "서울"
+    ],
+    "location": "서울",
+    "summary": "대학 면접·논술 수험생 도미토리 50% 할인",
+    "priceLabel": "도미토리 50%",
+    "price": null,
+    "discountPercent": 50,
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-13",
+    "eligibility": "만24세 이하 2027학년도 수능 응시자 중 대학 면접·논술 응시자",
+    "companion": "동반 이용 시 적용 불가",
+    "documents": [
+      "만24세 이하 2027학년도 수능 응시자 중 대학 면접·논술 응시자"
+    ],
+    "conditions": [
+      "부모가 전화로 예약(02-319-1318)",
+      "하루 남2명·여2명 선착순",
+      "1인1회 최대2박, 본인만 이용",
+      "대학 면접·논술 수험표와 보호자 동의서",
+      "숙박 7일 전부터 변경·취소 위약금"
+    ],
+    "howTo": "부모가 전화로 예약(02-319-1318)",
+    "sourceUrl": "https://www.seoulyh.go.kr/notice/?bmode=view&idx=175706524",
+    "sourceName": "서울유스호스텔 공식 공지",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "면접·논술",
+      "선착순"
+    ]
+  },
+  {
+    "id": "ybm-gangnam",
+    "brand": "YBM어학원 강남센터",
+    "title": "YBM어학원 강남센터 수험생 혜택",
+    "category": "생활·교육",
+    "regions": [
+      "서울"
+    ],
+    "location": "서울",
+    "summary": "수능 응시생 강좌 수강료 20% 할인",
+    "priceLabel": "수강료 20%",
+    "price": null,
+    "discountPercent": 20,
+    "startDate": "2026-11-13",
+    "endDate": "2026-12-07",
+    "eligibility": "2027학년도 수능 응시생",
+    "companion": "본인 대상",
+    "documents": [
+      "2027학년도 수능 응시생"
+    ],
+    "conditions": [
+      "토익·토스·오픽·회화·일본어·중국어 등",
+      "일부 프로그램 제외",
+      "인증 방법과 적용 강좌는 센터 확인"
+    ],
+    "howTo": "토익·토스·오픽·회화·일본어·중국어 등",
+    "sourceUrl": "https://www.ybmedu-gangnam.com/event/202",
+    "sourceName": "YBM 강남센터 공식 이벤트 / 공감신문",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://www.gokorea.kr/news/articleView.html?idxno=886478"
+      },
+      {
+        "label": "추가 확인 출처",
+        "url": "https://www.ybmedu-e4u.com/event/more"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "saintaugustin",
+    "brand": "생어거스틴",
+    "title": "생어거스틴 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "수험표 제시 40%, 최대 3만원 할인",
+    "priceLabel": "40% · 최대 3만원",
+    "price": null,
+    "discountPercent": 40,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-14",
+    "eligibility": "수험표 제시",
+    "companion": "테이블당 적용",
+    "documents": [
+      "수험표 제시"
+    ],
+    "conditions": [
+      "테이블당 1회",
+      "참여 매장·중복 가능 여부는 원문/매장 확인"
+    ],
+    "howTo": "테이블당 1회",
+    "sourceUrl": "https://suneung.superwork.ai.kr/brand/saintaugustin/",
+    "sourceName": "수험표 할인 지도 · 공식 확인 필요",
+    "sourceType": "reference",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "needs-check",
+    "notes": "공식 원문 아직 미확인, 방문 전 확인 목록",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "qooqoo",
+    "brand": "쿠우쿠우·올웨이즈샤브",
+    "title": "쿠우쿠우·올웨이즈샤브 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "브랜드별 7,000원 할인 쿠폰",
+    "priceLabel": "7,000원 쿠폰",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-23",
+    "eligibility": "2027학년도 수능 수험생",
+    "companion": "본인 대상",
+    "documents": [
+      "2027학년도 수능 수험생"
+    ],
+    "conditions": [
+      "앱 쿠폰 발급 기간 11/16~23",
+      "브랜드별 ID당 1매",
+      "실물 수험표와 신분증 필수, 사진·복사본 불가"
+    ],
+    "howTo": "앱 쿠폰 발급 기간 11/16~23",
+    "sourceUrl": "https://www.qooqoo.co.kr/bbs/board.php?bo_table=promotion&wr_id=149",
+    "sourceName": "쿠우쿠우 공식 이벤트",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "lagrillia",
+    "brand": "라그릴리아",
+    "title": "라그릴리아 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "5만원 이상 주문 시 지정 스테이크·폭립 50% 할인",
+    "priceLabel": "지정 메뉴 50%",
+    "price": null,
+    "discountPercent": 50,
+    "startDate": "2026-11-10",
+    "endDate": "2026-11-30",
+    "eligibility": "카카오톡 채널 추가, 수험표 또는 접수증 제시",
+    "companion": "테이블당 혜택",
+    "documents": [
+      "카카오톡 채널 추가, 수험표 또는 접수증 제시"
+    ],
+    "conditions": [
+      "테이블당1회",
+      "온더스톤 부채살·BBQ 폭립 플래터 대상",
+      "공항점 등 일부 제외",
+      "행사 메뉴 외 제휴 할인 중복 가능"
+    ],
+    "howTo": "테이블당1회",
+    "sourceUrl": "https://www.smdnewsroom.co.kr/라그릴리아·스트릿-수능-수험생-응원-프로모션-진/",
+    "sourceName": "상미당 공식 뉴스룸",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "streat",
+    "brand": "스트릿",
+    "title": "스트릿 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "밀크티 또는 레몬에이드 1잔 무료",
+    "priceLabel": "음료 1잔 무료",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-10",
+    "endDate": "2026-11-30",
+    "eligibility": "수험표 또는 수능 응시원서 접수증 제시",
+    "companion": "본인 대상",
+    "documents": [
+      "수험표 또는 수능 응시원서 접수증 제시"
+    ],
+    "conditions": [
+      "공항점 등 일부 매장 제외",
+      "행사 매장·이용 조건은 브랜드 공지 확인"
+    ],
+    "howTo": "공항점 등 일부 매장 제외",
+    "sourceUrl": "https://www.smdnewsroom.co.kr/라그릴리아·스트릿-수능-수험생-응원-프로모션-진/",
+    "sourceName": "상미당 공식 뉴스룸",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "63-dining",
+    "brand": "63 레스토랑",
+    "title": "63 레스토랑 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "서울"
+    ],
+    "location": "서울",
+    "summary": "워킹온더클라우드·슈치쿠·백리향 지정 코스 40% 할인",
+    "priceLabel": "지정 코스 40%",
+    "price": null,
+    "discountPercent": 40,
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-30",
+    "eligibility": "2027학년도 수험표와 신분증",
+    "companion": "본인 대상",
+    "documents": [
+      "2027학년도 수험표와 신분증"
+    ],
+    "conditions": [
+      "예약 시 수험생 행사 이용 고지",
+      "테이블당 수험생1명",
+      "동반·다른 할인 중복 불가"
+    ],
+    "howTo": "예약 시 수험생 행사 이용 고지",
+    "sourceUrl": "https://kbthink.com/life/card/2026-csat-discounts.html",
+    "sourceName": "KB국민은행 KB의 생각",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "hiseoul-hostel",
+    "brand": "하이서울유스호스텔",
+    "title": "하이서울유스호스텔 수험생 혜택",
+    "category": "여행",
+    "regions": [
+      "서울"
+    ],
+    "location": "서울",
+    "summary": "수험생 지정 객실 50% 할인",
+    "priceLabel": "객실 50%",
+    "price": null,
+    "discountPercent": 50,
+    "startDate": "2026-10-19",
+    "endDate": "2026-11-30",
+    "eligibility": "만24세 이하 수능 응시자",
+    "companion": "본인 대상",
+    "documents": [
+      "만24세 이하 수능 응시자"
+    ],
+    "conditions": [
+      "캡슐룸·1~3인실",
+      "전화 예약 후 현장 결제",
+      "수험표와 부모 동의서 지참",
+      "선착순, 숙박3일 전부터 취소·변경 위약금"
+    ],
+    "howTo": "캡슐룸·1~3인실",
+    "sourceUrl": "https://hiseoulyh.com/bbs/board.php?bo_table=notice&sca=공지&wr_id=2375",
+    "sourceName": "하이서울유스호스텔 공식 공지",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "ashley-queens",
+    "brand": "애슐리퀸즈",
+    "title": "애슐리퀸즈 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "평일 올데이 19,900원",
+    "priceLabel": "19,900원",
+    "price": 19900,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-30",
+    "eligibility": "성명·생년월일 포함 수험표·수시 원서·합격증 출력본",
+    "companion": "본인 대상",
+    "documents": [
+      "성명·생년월일 포함 수험표·수시 원서·합격증 출력본"
+    ],
+    "conditions": [
+      "평일 한정",
+      "롯데몰 수지·여의도 한강공원·일부 켄싱턴 리조트점 제외",
+      "수험생 본인, 행사중 매일 적용 안내"
+    ],
+    "howTo": "평일 한정",
+    "sourceUrl": "https://www.instagram.com/p/Df3S5_YgQCv/",
+    "sourceName": "애슐리 공식 계정 게시물 공개 인덱스",
+    "sourceType": "reference",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://www.pixnoy.com/de/post/6713511415721163593233/"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "공식 계정 게시물의 공개 인덱싱 사본으로 확인",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "shabu-allday",
+    "brand": "샤브올데이",
+    "title": "샤브올데이 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "수험생 본인 13,900원",
+    "priceLabel": "13,900원",
+    "price": 13900,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-22",
+    "eligibility": "수험표 지참 수험생 본인",
+    "companion": "본인 대상",
+    "documents": [
+      "수험표 지참 수험생 본인"
+    ],
+    "conditions": [
+      "초등학생 이용 가격 적용",
+      "동반 고객 정상가",
+      "자세한 제외점은 브랜드 공지 확인"
+    ],
+    "howTo": "초등학생 이용 가격 적용",
+    "sourceUrl": "https://www.yna.co.kr/view/AKR20261118058400030",
+    "sourceName": "연합뉴스 외식업계 발표 보도",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "dominos-young",
+    "brand": "도미노피자",
+    "title": "도미노피자 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "14~34세 회원 M·L 피자 포장 50% 할인",
+    "priceLabel": "포장 50%",
+    "price": null,
+    "discountPercent": 50,
+    "startDate": "2026-11-20",
+    "endDate": "2026-11-22",
+    "eligibility": "만14~34세 자사앱 매니아 회원",
+    "companion": "본인 대상",
+    "documents": [],
+    "conditions": [
+      "방문포장 주문",
+      "수험표 할인과 별개인 연령·회원 행사"
+    ],
+    "howTo": "방문포장 주문",
+    "sourceUrl": "https://web.dominos.co.kr/event/viewHtml?gubun=E0200&seq=2493",
+    "sourceName": "도미노피자 공식 이벤트 / 연합뉴스",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://www.yna.co.kr/view/AKR20261118058400030"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "수험표 불필요"
+    ]
+  },
+  {
+    "id": "yupdduk-lottery",
+    "brand": "동대문엽기떡볶이",
+    "title": "동대문엽기떡볶이 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "14,000원 앱 쿠폰 5,000명 추첨",
+    "priceLabel": "14,000원 쿠폰 추첨",
+    "price": null,
+    "discountPercent": null,
+    "startDate": null,
+    "endDate": "2026-11-22",
+    "eligibility": "2006~2008년생 엽기떡볶이 앱 회원",
+    "companion": "본인 대상",
+    "documents": [],
+    "conditions": [
+      "공식 이벤트 신청서 응모",
+      "1인1회",
+      "11/30 앱 알림·문자 발표",
+      "쿠폰 사용기한은 당첨 쿠폰 확인"
+    ],
+    "howTo": "공식 이벤트 신청서 응모",
+    "sourceUrl": "https://kbthink.com/life/card/2026-csat-discounts.html",
+    "sourceName": "KB국민은행 KB의 생각",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "신청 시작일 미확인; 마감일은 확인",
+    "featured": false,
+    "tags": [
+      "추첨",
+      "수험표 불필요"
+    ]
+  },
+  {
+    "id": "kt-november",
+    "brand": "KT 11월 수능 스페셜",
+    "title": "KT 11월 수능 스페셜 수험생 혜택",
+    "category": "쇼핑·통신",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "스타벅스 음료·올리브영 3,000원 상품권",
+    "priceLabel": "음료 + 3,000원권",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-30",
+    "eligibility": "2006~2008년생 KT멤버십 고객",
+    "companion": "본인 대상",
+    "documents": [],
+    "conditions": [
+      "11/19 오전10시 다운로드 개시",
+      "올리브영 선착순1만명",
+      "수능 스페셜2종 모두 이용 가능 안내"
+    ],
+    "howTo": "11/19 오전10시 다운로드 개시",
+    "sourceUrl": "https://app.membership.kt.com/eventpage/evn162130110/daldal_main.html",
+    "sourceName": "KT멤버십 공식 이벤트",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "선착순",
+      "수험표 불필요"
+    ]
+  },
+  {
+    "id": "olens",
+    "brand": "오렌즈",
+    "title": "오렌즈 수험생 혜택",
+    "category": "생활·교육",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "정회원 수험생 5,000원, 친구와 함께 구매 시 추가1,000원",
+    "priceLabel": "5,000원 할인",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-22",
+    "eligibility": "오렌즈 정회원, 매장 수험표 제시",
+    "companion": "친구와 함께 구매 시 추가혜택",
+    "documents": [
+      "오렌즈 정회원, 매장 수험표 제시"
+    ],
+    "conditions": [
+      "대상 상품·최소구매 조건은 매장/쿠폰 확인"
+    ],
+    "howTo": "대상 상품·최소구매 조건은 매장/쿠폰 확인",
+    "sourceUrl": "https://o-lens.com/events/22093",
+    "sourceName": "오렌즈 공식 이벤트",
+    "sourceType": "official",
+    "extraSources": [
+      {
+        "label": "추가 확인 출처",
+        "url": "https://myteatime.kr/beauty/?bmode=view&idx=175725325"
+      }
+    ],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "musinsa-student",
+    "brand": "무신사",
+    "title": "무신사 수험생 혜택",
+    "category": "쇼핑·통신",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "7만원 이상 구매 시 5,000원 수능 쿠폰",
+    "priceLabel": "5,000원 쿠폰",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-02",
+    "eligibility": "2007~2008년생, 2026-11-09까지 가입 회원",
+    "companion": "본인 대상",
+    "documents": [],
+    "conditions": [
+      "11/10 이후 신규 회원 제외",
+      "마이>쿠폰함에서 수능 검색",
+      "일부 상품 제외"
+    ],
+    "howTo": "11/10 이후 신규 회원 제외",
+    "sourceUrl": "https://www.musinsa.com/content/1569521073297955688",
+    "sourceName": "무신사 공식 콘텐츠",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "수험표 불필요"
+    ]
+  },
+  {
+    "id": "musinsa-burger",
+    "brand": "무신사 성수 버거트럭",
+    "title": "무신사 성수 버거트럭 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "서울"
+    ],
+    "location": "서울",
+    "summary": "수험표 인증 후 버거팩·쿠폰팩 증정",
+    "priceLabel": "버거팩 증정",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-21",
+    "endDate": "2026-11-22",
+    "eligibility": "2027학년도 수능 응시자, 수험표와 무신사앱 출석체크",
+    "companion": "본인 대상",
+    "documents": [
+      "2027학년도 수능 응시자, 수험표와 무신사앱 출석체크"
+    ],
+    "conditions": [
+      "11~17시, 선착순 소진 종료",
+      "성수 메가스토어 현장",
+      "에디션 굿즈는 하루10명 랜덤"
+    ],
+    "howTo": "11~17시, 선착순 소진 종료",
+    "sourceUrl": "https://www.musinsa.com/content/1567055107573873687",
+    "sourceName": "무신사 공식 콘텐츠",
+    "sourceType": "official",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": [
+      "선착순"
+    ]
+  },
+  {
+    "id": "jw-flavors",
+    "brand": "JW 메리어트 서울 플레이버즈",
+    "title": "JW 메리어트 서울 플레이버즈 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "서울"
+    ],
+    "location": "서울",
+    "summary": "평일 성인3명 식사 시 수험생1명 무료",
+    "priceLabel": "성인 3인 중 1인 무료",
+    "price": null,
+    "discountPercent": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-30",
+    "eligibility": "수험생 포함 성인3명 이상",
+    "companion": "성인3명 중1명 무료",
+    "documents": [
+      "수험생 포함 성인3명 이상"
+    ],
+    "conditions": [
+      "평일 런치·디너",
+      "전화 예약 및 수험표 지참",
+      "동반 정상가 성인 인원 조건"
+    ],
+    "howTo": "평일 런치·디너",
+    "sourceUrl": "https://www.newsis.com/view/NISX20261119_0003875590",
+    "sourceName": "뉴시스 호텔 발표 보도",
+    "sourceType": "news",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "verified",
+    "notes": "",
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "vips-unconfirmed",
+    "brand": "빕스",
+    "title": "빕스 수험생 혜택",
+    "category": "외식·카페",
+    "regions": [
+      "전국"
+    ],
+    "location": "전국 · 참여 매장/온라인",
+    "summary": "올해 수험생 행사 확인 필요",
+    "priceLabel": "올해 공지 미확인",
+    "price": null,
+    "discountPercent": null,
+    "startDate": null,
+    "endDate": null,
+    "eligibility": "공식 행사 발표 여부 확인",
+    "companion": "본인 대상",
+    "documents": [
+      "공식 행사 발표 여부 확인"
+    ],
+    "conditions": [
+      "2025년 2026학년도 할인은 올해 혜택으로 사용하지 않음",
+      "방문 지점 또는 공식 앱 공지 확인"
+    ],
+    "howTo": "2025년 2026학년도 할인은 올해 혜택으로 사용하지 않음",
+    "sourceUrl": "https://suneung.superwork.ai.kr/brand/vips/",
+    "sourceName": "수험표 할인 지도 · 올해 미확인",
+    "sourceType": "reference",
+    "extraSources": [],
+    "verifiedAt": "2026-12-03",
+    "verification": "needs-check",
+    "notes": "",
+    "featured": false,
+    "tags": []
+  }
+]

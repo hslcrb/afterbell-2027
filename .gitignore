@@ -1,0 +1,13 @@
+node_modules/
+.next/
+dist/
+.cloudflare/
+.wrangler/
+.env*
+.dev.vars*
+*.tsbuildinfo
+.DS_Store
+.vinext/
+
+# Original font is pinned and checked by scripts/prepare-assets.mjs
+public/fonts/wanted-sans/*.woff2
